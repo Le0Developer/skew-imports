@@ -1,0 +1,46 @@
+# Generated from WebIDL global scopes by tools/generate.mjs; do not edit.
+if TARGET ==.JAVASCRIPT {
+
+  if WEB_CONTEXT ==.WINDOW {
+    const window HTMLWindow = dynamic.globalThis.window
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    const document HTMLDocument = dynamic.globalThis.document
+  }
+
+  @import
+  def setTimeout(handler string, timeout int) int
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    @rename("self")
+    const selfValue WorkerGlobalScope
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def importScripts
+
+    @import
+    def importScripts(urls string)
+    def importScripts(urls List<string>) {
+      dynamic.globalThis.importScripts.apply(dynamic.globalThis, urls)
+    }
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def postMessage(message dynamic)
+  }
+
+  if WEB_CONTEXT ==.SHARED_WORKER {
+    @import
+    var name string
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def skipWaiting
+  }
+}

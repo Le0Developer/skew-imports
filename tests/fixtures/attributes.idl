@@ -1,0 +1,7 @@
+interface Widget {
+  readonly attribute unsigned long startOffset;
+  attribute DOMString title;
+  attribute boolean switch;
+  attribute long? selectionStart;
+  readonly attribute unsigned long long size;
+};

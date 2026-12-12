@@ -1,0 +1,7 @@
+interface Widget {
+  constructor(DOMString name);
+  undefined reset();
+  Promise<DOMString> load();
+  boolean contains(DOMString value);
+  undefined select(optional long start = 0, optional long end = 0);
+};

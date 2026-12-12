@@ -1,0 +1,3 @@
+interface HTMLElement {};
+[LegacyFactoryFunction=Image(optional unsigned long width, optional unsigned long height)]
+interface HTMLImageElement : HTMLElement {};

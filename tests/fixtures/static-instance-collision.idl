@@ -1,0 +1,4 @@
+interface Response {
+  any json();
+  static Response json(any data);
+};

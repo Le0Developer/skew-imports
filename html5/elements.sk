@@ -1,0 +1,935 @@
+# Generated from element metadata and WebIDL exposure sets; do not edit.
+if TARGET ==.JAVASCRIPT {
+
+  if WEB_CONTEXT ==.WINDOW {
+    class HTMLDocument {
+      def createAnchorElement HTMLAnchorElement {
+        return createElement("a") as HTMLAnchorElement
+      }
+      def createAnchorElement(options ElementCreationOptions) HTMLAnchorElement {
+        return createElement("a", options) as HTMLAnchorElement
+      }
+      def createAbbrElement HTMLElement {
+        return createElement("abbr") as HTMLElement
+      }
+      def createAbbrElement(options ElementCreationOptions) HTMLElement {
+        return createElement("abbr", options) as HTMLElement
+      }
+      def createAcronymElement HTMLElement {
+        return createElement("acronym") as HTMLElement
+      }
+      def createAcronymElement(options ElementCreationOptions) HTMLElement {
+        return createElement("acronym", options) as HTMLElement
+      }
+      def createAddressElement HTMLElement {
+        return createElement("address") as HTMLElement
+      }
+      def createAddressElement(options ElementCreationOptions) HTMLElement {
+        return createElement("address", options) as HTMLElement
+      }
+      def createAppletElement HTMLUnknownElement {
+        return createElement("applet") as HTMLUnknownElement
+      }
+      def createAppletElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("applet", options) as HTMLUnknownElement
+      }
+      def createAreaElement HTMLAreaElement {
+        return createElement("area") as HTMLAreaElement
+      }
+      def createAreaElement(options ElementCreationOptions) HTMLAreaElement {
+        return createElement("area", options) as HTMLAreaElement
+      }
+      def createArticleElement HTMLElement {
+        return createElement("article") as HTMLElement
+      }
+      def createArticleElement(options ElementCreationOptions) HTMLElement {
+        return createElement("article", options) as HTMLElement
+      }
+      def createAsideElement HTMLElement {
+        return createElement("aside") as HTMLElement
+      }
+      def createAsideElement(options ElementCreationOptions) HTMLElement {
+        return createElement("aside", options) as HTMLElement
+      }
+      def createAudioElement HTMLAudioElement {
+        return createElement("audio") as HTMLAudioElement
+      }
+      def createAudioElement(options ElementCreationOptions) HTMLAudioElement {
+        return createElement("audio", options) as HTMLAudioElement
+      }
+      def createBElement HTMLElement {
+        return createElement("b") as HTMLElement
+      }
+      def createBElement(options ElementCreationOptions) HTMLElement {
+        return createElement("b", options) as HTMLElement
+      }
+      def createBaseElement HTMLBaseElement {
+        return createElement("base") as HTMLBaseElement
+      }
+      def createBaseElement(options ElementCreationOptions) HTMLBaseElement {
+        return createElement("base", options) as HTMLBaseElement
+      }
+      def createBasefontElement HTMLElement {
+        return createElement("basefont") as HTMLElement
+      }
+      def createBasefontElement(options ElementCreationOptions) HTMLElement {
+        return createElement("basefont", options) as HTMLElement
+      }
+      def createBdiElement HTMLElement {
+        return createElement("bdi") as HTMLElement
+      }
+      def createBdiElement(options ElementCreationOptions) HTMLElement {
+        return createElement("bdi", options) as HTMLElement
+      }
+      def createBdoElement HTMLElement {
+        return createElement("bdo") as HTMLElement
+      }
+      def createBdoElement(options ElementCreationOptions) HTMLElement {
+        return createElement("bdo", options) as HTMLElement
+      }
+      def createBgsoundElement HTMLUnknownElement {
+        return createElement("bgsound") as HTMLUnknownElement
+      }
+      def createBgsoundElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("bgsound", options) as HTMLUnknownElement
+      }
+      def createBigElement HTMLElement {
+        return createElement("big") as HTMLElement
+      }
+      def createBigElement(options ElementCreationOptions) HTMLElement {
+        return createElement("big", options) as HTMLElement
+      }
+      def createBlinkElement HTMLUnknownElement {
+        return createElement("blink") as HTMLUnknownElement
+      }
+      def createBlinkElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("blink", options) as HTMLUnknownElement
+      }
+      def createBlockquoteElement HTMLQuoteElement {
+        return createElement("blockquote") as HTMLQuoteElement
+      }
+      def createBlockquoteElement(options ElementCreationOptions) HTMLQuoteElement {
+        return createElement("blockquote", options) as HTMLQuoteElement
+      }
+      def createBodyElement HTMLBodyElement {
+        return createElement("body") as HTMLBodyElement
+      }
+      def createBodyElement(options ElementCreationOptions) HTMLBodyElement {
+        return createElement("body", options) as HTMLBodyElement
+      }
+      def createBRElement HTMLBRElement {
+        return createElement("br") as HTMLBRElement
+      }
+      def createBRElement(options ElementCreationOptions) HTMLBRElement {
+        return createElement("br", options) as HTMLBRElement
+      }
+      def createButtonElement HTMLButtonElement {
+        return createElement("button") as HTMLButtonElement
+      }
+      def createButtonElement(options ElementCreationOptions) HTMLButtonElement {
+        return createElement("button", options) as HTMLButtonElement
+      }
+      def createCanvasElement HTMLCanvasElement {
+        return createElement("canvas") as HTMLCanvasElement
+      }
+      def createCanvasElement(options ElementCreationOptions) HTMLCanvasElement {
+        return createElement("canvas", options) as HTMLCanvasElement
+      }
+      def createTableCaptionElement HTMLTableCaptionElement {
+        return createElement("caption") as HTMLTableCaptionElement
+      }
+      def createTableCaptionElement(options ElementCreationOptions) HTMLTableCaptionElement {
+        return createElement("caption", options) as HTMLTableCaptionElement
+      }
+      def createCenterElement HTMLElement {
+        return createElement("center") as HTMLElement
+      }
+      def createCenterElement(options ElementCreationOptions) HTMLElement {
+        return createElement("center", options) as HTMLElement
+      }
+      def createCiteElement HTMLElement {
+        return createElement("cite") as HTMLElement
+      }
+      def createCiteElement(options ElementCreationOptions) HTMLElement {
+        return createElement("cite", options) as HTMLElement
+      }
+      def createCodeElement HTMLElement {
+        return createElement("code") as HTMLElement
+      }
+      def createCodeElement(options ElementCreationOptions) HTMLElement {
+        return createElement("code", options) as HTMLElement
+      }
+      def createColElement HTMLTableColElement {
+        return createElement("col") as HTMLTableColElement
+      }
+      def createColElement(options ElementCreationOptions) HTMLTableColElement {
+        return createElement("col", options) as HTMLTableColElement
+      }
+      def createColgroupElement HTMLTableColElement {
+        return createElement("colgroup") as HTMLTableColElement
+      }
+      def createColgroupElement(options ElementCreationOptions) HTMLTableColElement {
+        return createElement("colgroup", options) as HTMLTableColElement
+      }
+      def createDataElement HTMLDataElement {
+        return createElement("data") as HTMLDataElement
+      }
+      def createDataElement(options ElementCreationOptions) HTMLDataElement {
+        return createElement("data", options) as HTMLDataElement
+      }
+      def createDataListElement HTMLDataListElement {
+        return createElement("datalist") as HTMLDataListElement
+      }
+      def createDataListElement(options ElementCreationOptions) HTMLDataListElement {
+        return createElement("datalist", options) as HTMLDataListElement
+      }
+      def createDdElement HTMLElement {
+        return createElement("dd") as HTMLElement
+      }
+      def createDdElement(options ElementCreationOptions) HTMLElement {
+        return createElement("dd", options) as HTMLElement
+      }
+      def createDelElement HTMLModElement {
+        return createElement("del") as HTMLModElement
+      }
+      def createDelElement(options ElementCreationOptions) HTMLModElement {
+        return createElement("del", options) as HTMLModElement
+      }
+      def createDetailsElement HTMLDetailsElement {
+        return createElement("details") as HTMLDetailsElement
+      }
+      def createDetailsElement(options ElementCreationOptions) HTMLDetailsElement {
+        return createElement("details", options) as HTMLDetailsElement
+      }
+      def createDfnElement HTMLElement {
+        return createElement("dfn") as HTMLElement
+      }
+      def createDfnElement(options ElementCreationOptions) HTMLElement {
+        return createElement("dfn", options) as HTMLElement
+      }
+      def createDialogElement HTMLDialogElement {
+        return createElement("dialog") as HTMLDialogElement
+      }
+      def createDialogElement(options ElementCreationOptions) HTMLDialogElement {
+        return createElement("dialog", options) as HTMLDialogElement
+      }
+      def createDirectoryElement HTMLDirectoryElement {
+        return createElement("dir") as HTMLDirectoryElement
+      }
+      def createDirectoryElement(options ElementCreationOptions) HTMLDirectoryElement {
+        return createElement("dir", options) as HTMLDirectoryElement
+      }
+      def createDivElement HTMLDivElement {
+        return createElement("div") as HTMLDivElement
+      }
+      def createDivElement(options ElementCreationOptions) HTMLDivElement {
+        return createElement("div", options) as HTMLDivElement
+      }
+      def createDListElement HTMLDListElement {
+        return createElement("dl") as HTMLDListElement
+      }
+      def createDListElement(options ElementCreationOptions) HTMLDListElement {
+        return createElement("dl", options) as HTMLDListElement
+      }
+      def createDtElement HTMLElement {
+        return createElement("dt") as HTMLElement
+      }
+      def createDtElement(options ElementCreationOptions) HTMLElement {
+        return createElement("dt", options) as HTMLElement
+      }
+      def createEmElement HTMLElement {
+        return createElement("em") as HTMLElement
+      }
+      def createEmElement(options ElementCreationOptions) HTMLElement {
+        return createElement("em", options) as HTMLElement
+      }
+      def createEmbedElement HTMLEmbedElement {
+        return createElement("embed") as HTMLEmbedElement
+      }
+      def createEmbedElement(options ElementCreationOptions) HTMLEmbedElement {
+        return createElement("embed", options) as HTMLEmbedElement
+      }
+      def createFieldSetElement HTMLFieldSetElement {
+        return createElement("fieldset") as HTMLFieldSetElement
+      }
+      def createFieldSetElement(options ElementCreationOptions) HTMLFieldSetElement {
+        return createElement("fieldset", options) as HTMLFieldSetElement
+      }
+      def createFigcaptionElement HTMLElement {
+        return createElement("figcaption") as HTMLElement
+      }
+      def createFigcaptionElement(options ElementCreationOptions) HTMLElement {
+        return createElement("figcaption", options) as HTMLElement
+      }
+      def createFigureElement HTMLElement {
+        return createElement("figure") as HTMLElement
+      }
+      def createFigureElement(options ElementCreationOptions) HTMLElement {
+        return createElement("figure", options) as HTMLElement
+      }
+      def createFontElement HTMLFontElement {
+        return createElement("font") as HTMLFontElement
+      }
+      def createFontElement(options ElementCreationOptions) HTMLFontElement {
+        return createElement("font", options) as HTMLFontElement
+      }
+      def createFooterElement HTMLElement {
+        return createElement("footer") as HTMLElement
+      }
+      def createFooterElement(options ElementCreationOptions) HTMLElement {
+        return createElement("footer", options) as HTMLElement
+      }
+      def createFormElement HTMLFormElement {
+        return createElement("form") as HTMLFormElement
+      }
+      def createFormElement(options ElementCreationOptions) HTMLFormElement {
+        return createElement("form", options) as HTMLFormElement
+      }
+      def createFrameElement HTMLFrameElement {
+        return createElement("frame") as HTMLFrameElement
+      }
+      def createFrameElement(options ElementCreationOptions) HTMLFrameElement {
+        return createElement("frame", options) as HTMLFrameElement
+      }
+      def createFrameSetElement HTMLFrameSetElement {
+        return createElement("frameset") as HTMLFrameSetElement
+      }
+      def createFrameSetElement(options ElementCreationOptions) HTMLFrameSetElement {
+        return createElement("frameset", options) as HTMLFrameSetElement
+      }
+      def createH1Element HTMLHeadingElement {
+        return createElement("h1") as HTMLHeadingElement
+      }
+      def createH1Element(options ElementCreationOptions) HTMLHeadingElement {
+        return createElement("h1", options) as HTMLHeadingElement
+      }
+      def createH2Element HTMLHeadingElement {
+        return createElement("h2") as HTMLHeadingElement
+      }
+      def createH2Element(options ElementCreationOptions) HTMLHeadingElement {
+        return createElement("h2", options) as HTMLHeadingElement
+      }
+      def createH3Element HTMLHeadingElement {
+        return createElement("h3") as HTMLHeadingElement
+      }
+      def createH3Element(options ElementCreationOptions) HTMLHeadingElement {
+        return createElement("h3", options) as HTMLHeadingElement
+      }
+      def createH4Element HTMLHeadingElement {
+        return createElement("h4") as HTMLHeadingElement
+      }
+      def createH4Element(options ElementCreationOptions) HTMLHeadingElement {
+        return createElement("h4", options) as HTMLHeadingElement
+      }
+      def createH5Element HTMLHeadingElement {
+        return createElement("h5") as HTMLHeadingElement
+      }
+      def createH5Element(options ElementCreationOptions) HTMLHeadingElement {
+        return createElement("h5", options) as HTMLHeadingElement
+      }
+      def createH6Element HTMLHeadingElement {
+        return createElement("h6") as HTMLHeadingElement
+      }
+      def createH6Element(options ElementCreationOptions) HTMLHeadingElement {
+        return createElement("h6", options) as HTMLHeadingElement
+      }
+      def createHeadElement HTMLHeadElement {
+        return createElement("head") as HTMLHeadElement
+      }
+      def createHeadElement(options ElementCreationOptions) HTMLHeadElement {
+        return createElement("head", options) as HTMLHeadElement
+      }
+      def createHeaderElement HTMLElement {
+        return createElement("header") as HTMLElement
+      }
+      def createHeaderElement(options ElementCreationOptions) HTMLElement {
+        return createElement("header", options) as HTMLElement
+      }
+      def createHgroupElement HTMLElement {
+        return createElement("hgroup") as HTMLElement
+      }
+      def createHgroupElement(options ElementCreationOptions) HTMLElement {
+        return createElement("hgroup", options) as HTMLElement
+      }
+      def createHRElement HTMLHRElement {
+        return createElement("hr") as HTMLHRElement
+      }
+      def createHRElement(options ElementCreationOptions) HTMLHRElement {
+        return createElement("hr", options) as HTMLHRElement
+      }
+      def createHtmlElement HTMLHtmlElement {
+        return createElement("html") as HTMLHtmlElement
+      }
+      def createHtmlElement(options ElementCreationOptions) HTMLHtmlElement {
+        return createElement("html", options) as HTMLHtmlElement
+      }
+      def createIElement HTMLElement {
+        return createElement("i") as HTMLElement
+      }
+      def createIElement(options ElementCreationOptions) HTMLElement {
+        return createElement("i", options) as HTMLElement
+      }
+      def createIFrameElement HTMLIFrameElement {
+        return createElement("iframe") as HTMLIFrameElement
+      }
+      def createIFrameElement(options ElementCreationOptions) HTMLIFrameElement {
+        return createElement("iframe", options) as HTMLIFrameElement
+      }
+      def createImageElement HTMLImageElement {
+        return createElement("img") as HTMLImageElement
+      }
+      def createImageElement(options ElementCreationOptions) HTMLImageElement {
+        return createElement("img", options) as HTMLImageElement
+      }
+      def createInputElement HTMLInputElement {
+        return createElement("input") as HTMLInputElement
+      }
+      def createInputElement(options ElementCreationOptions) HTMLInputElement {
+        return createElement("input", options) as HTMLInputElement
+      }
+      def createInsElement HTMLModElement {
+        return createElement("ins") as HTMLModElement
+      }
+      def createInsElement(options ElementCreationOptions) HTMLModElement {
+        return createElement("ins", options) as HTMLModElement
+      }
+      def createIsindexElement HTMLUnknownElement {
+        return createElement("isindex") as HTMLUnknownElement
+      }
+      def createIsindexElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("isindex", options) as HTMLUnknownElement
+      }
+      def createKbdElement HTMLElement {
+        return createElement("kbd") as HTMLElement
+      }
+      def createKbdElement(options ElementCreationOptions) HTMLElement {
+        return createElement("kbd", options) as HTMLElement
+      }
+      def createKeygenElement HTMLUnknownElement {
+        return createElement("keygen") as HTMLUnknownElement
+      }
+      def createKeygenElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("keygen", options) as HTMLUnknownElement
+      }
+      def createLabelElement HTMLLabelElement {
+        return createElement("label") as HTMLLabelElement
+      }
+      def createLabelElement(options ElementCreationOptions) HTMLLabelElement {
+        return createElement("label", options) as HTMLLabelElement
+      }
+      def createLegendElement HTMLLegendElement {
+        return createElement("legend") as HTMLLegendElement
+      }
+      def createLegendElement(options ElementCreationOptions) HTMLLegendElement {
+        return createElement("legend", options) as HTMLLegendElement
+      }
+      def createLIElement HTMLLIElement {
+        return createElement("li") as HTMLLIElement
+      }
+      def createLIElement(options ElementCreationOptions) HTMLLIElement {
+        return createElement("li", options) as HTMLLIElement
+      }
+      def createLinkElement HTMLLinkElement {
+        return createElement("link") as HTMLLinkElement
+      }
+      def createLinkElement(options ElementCreationOptions) HTMLLinkElement {
+        return createElement("link", options) as HTMLLinkElement
+      }
+      def createListingElement HTMLPreElement {
+        return createElement("listing") as HTMLPreElement
+      }
+      def createListingElement(options ElementCreationOptions) HTMLPreElement {
+        return createElement("listing", options) as HTMLPreElement
+      }
+      def createMainElement HTMLElement {
+        return createElement("main") as HTMLElement
+      }
+      def createMainElement(options ElementCreationOptions) HTMLElement {
+        return createElement("main", options) as HTMLElement
+      }
+      def createMapElement HTMLMapElement {
+        return createElement("map") as HTMLMapElement
+      }
+      def createMapElement(options ElementCreationOptions) HTMLMapElement {
+        return createElement("map", options) as HTMLMapElement
+      }
+      def createMarkElement HTMLElement {
+        return createElement("mark") as HTMLElement
+      }
+      def createMarkElement(options ElementCreationOptions) HTMLElement {
+        return createElement("mark", options) as HTMLElement
+      }
+      def createMarqueeElement HTMLMarqueeElement {
+        return createElement("marquee") as HTMLMarqueeElement
+      }
+      def createMarqueeElement(options ElementCreationOptions) HTMLMarqueeElement {
+        return createElement("marquee", options) as HTMLMarqueeElement
+      }
+      def createMenuElement HTMLMenuElement {
+        return createElement("menu") as HTMLMenuElement
+      }
+      def createMenuElement(options ElementCreationOptions) HTMLMenuElement {
+        return createElement("menu", options) as HTMLMenuElement
+      }
+      def createMenuitemElement HTMLElement {
+        return createElement("menuitem") as HTMLElement
+      }
+      def createMenuitemElement(options ElementCreationOptions) HTMLElement {
+        return createElement("menuitem", options) as HTMLElement
+      }
+      def createMetaElement HTMLMetaElement {
+        return createElement("meta") as HTMLMetaElement
+      }
+      def createMetaElement(options ElementCreationOptions) HTMLMetaElement {
+        return createElement("meta", options) as HTMLMetaElement
+      }
+      def createMeterElement HTMLMeterElement {
+        return createElement("meter") as HTMLMeterElement
+      }
+      def createMeterElement(options ElementCreationOptions) HTMLMeterElement {
+        return createElement("meter", options) as HTMLMeterElement
+      }
+      def createMulticolElement HTMLUnknownElement {
+        return createElement("multicol") as HTMLUnknownElement
+      }
+      def createMulticolElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("multicol", options) as HTMLUnknownElement
+      }
+      def createNavElement HTMLElement {
+        return createElement("nav") as HTMLElement
+      }
+      def createNavElement(options ElementCreationOptions) HTMLElement {
+        return createElement("nav", options) as HTMLElement
+      }
+      def createNextidElement HTMLUnknownElement {
+        return createElement("nextid") as HTMLUnknownElement
+      }
+      def createNextidElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("nextid", options) as HTMLUnknownElement
+      }
+      def createNobrElement HTMLElement {
+        return createElement("nobr") as HTMLElement
+      }
+      def createNobrElement(options ElementCreationOptions) HTMLElement {
+        return createElement("nobr", options) as HTMLElement
+      }
+      def createNoembedElement HTMLElement {
+        return createElement("noembed") as HTMLElement
+      }
+      def createNoembedElement(options ElementCreationOptions) HTMLElement {
+        return createElement("noembed", options) as HTMLElement
+      }
+      def createNoframesElement HTMLElement {
+        return createElement("noframes") as HTMLElement
+      }
+      def createNoframesElement(options ElementCreationOptions) HTMLElement {
+        return createElement("noframes", options) as HTMLElement
+      }
+      def createNoscriptElement HTMLElement {
+        return createElement("noscript") as HTMLElement
+      }
+      def createNoscriptElement(options ElementCreationOptions) HTMLElement {
+        return createElement("noscript", options) as HTMLElement
+      }
+      def createObjectElement HTMLObjectElement {
+        return createElement("object") as HTMLObjectElement
+      }
+      def createObjectElement(options ElementCreationOptions) HTMLObjectElement {
+        return createElement("object", options) as HTMLObjectElement
+      }
+      def createOListElement HTMLOListElement {
+        return createElement("ol") as HTMLOListElement
+      }
+      def createOListElement(options ElementCreationOptions) HTMLOListElement {
+        return createElement("ol", options) as HTMLOListElement
+      }
+      def createOptGroupElement HTMLOptGroupElement {
+        return createElement("optgroup") as HTMLOptGroupElement
+      }
+      def createOptGroupElement(options ElementCreationOptions) HTMLOptGroupElement {
+        return createElement("optgroup", options) as HTMLOptGroupElement
+      }
+      def createOptionElement HTMLOptionElement {
+        return createElement("option") as HTMLOptionElement
+      }
+      def createOptionElement(options ElementCreationOptions) HTMLOptionElement {
+        return createElement("option", options) as HTMLOptionElement
+      }
+      def createOutputElement HTMLOutputElement {
+        return createElement("output") as HTMLOutputElement
+      }
+      def createOutputElement(options ElementCreationOptions) HTMLOutputElement {
+        return createElement("output", options) as HTMLOutputElement
+      }
+      def createParagraphElement HTMLParagraphElement {
+        return createElement("p") as HTMLParagraphElement
+      }
+      def createParagraphElement(options ElementCreationOptions) HTMLParagraphElement {
+        return createElement("p", options) as HTMLParagraphElement
+      }
+      def createParamElement HTMLParamElement {
+        return createElement("param") as HTMLParamElement
+      }
+      def createParamElement(options ElementCreationOptions) HTMLParamElement {
+        return createElement("param", options) as HTMLParamElement
+      }
+      def createPictureElement HTMLPictureElement {
+        return createElement("picture") as HTMLPictureElement
+      }
+      def createPictureElement(options ElementCreationOptions) HTMLPictureElement {
+        return createElement("picture", options) as HTMLPictureElement
+      }
+      def createPlaintextElement HTMLElement {
+        return createElement("plaintext") as HTMLElement
+      }
+      def createPlaintextElement(options ElementCreationOptions) HTMLElement {
+        return createElement("plaintext", options) as HTMLElement
+      }
+      def createPreElement HTMLPreElement {
+        return createElement("pre") as HTMLPreElement
+      }
+      def createPreElement(options ElementCreationOptions) HTMLPreElement {
+        return createElement("pre", options) as HTMLPreElement
+      }
+      def createProgressElement HTMLProgressElement {
+        return createElement("progress") as HTMLProgressElement
+      }
+      def createProgressElement(options ElementCreationOptions) HTMLProgressElement {
+        return createElement("progress", options) as HTMLProgressElement
+      }
+      def createQElement HTMLQuoteElement {
+        return createElement("q") as HTMLQuoteElement
+      }
+      def createQElement(options ElementCreationOptions) HTMLQuoteElement {
+        return createElement("q", options) as HTMLQuoteElement
+      }
+      def createRbElement HTMLElement {
+        return createElement("rb") as HTMLElement
+      }
+      def createRbElement(options ElementCreationOptions) HTMLElement {
+        return createElement("rb", options) as HTMLElement
+      }
+      def createRpElement HTMLElement {
+        return createElement("rp") as HTMLElement
+      }
+      def createRpElement(options ElementCreationOptions) HTMLElement {
+        return createElement("rp", options) as HTMLElement
+      }
+      def createRtElement HTMLElement {
+        return createElement("rt") as HTMLElement
+      }
+      def createRtElement(options ElementCreationOptions) HTMLElement {
+        return createElement("rt", options) as HTMLElement
+      }
+      def createRtcElement HTMLElement {
+        return createElement("rtc") as HTMLElement
+      }
+      def createRtcElement(options ElementCreationOptions) HTMLElement {
+        return createElement("rtc", options) as HTMLElement
+      }
+      def createRubyElement HTMLElement {
+        return createElement("ruby") as HTMLElement
+      }
+      def createRubyElement(options ElementCreationOptions) HTMLElement {
+        return createElement("ruby", options) as HTMLElement
+      }
+      def createSElement HTMLElement {
+        return createElement("s") as HTMLElement
+      }
+      def createSElement(options ElementCreationOptions) HTMLElement {
+        return createElement("s", options) as HTMLElement
+      }
+      def createSampElement HTMLElement {
+        return createElement("samp") as HTMLElement
+      }
+      def createSampElement(options ElementCreationOptions) HTMLElement {
+        return createElement("samp", options) as HTMLElement
+      }
+      def createScriptElement HTMLScriptElement {
+        return createElement("script") as HTMLScriptElement
+      }
+      def createScriptElement(options ElementCreationOptions) HTMLScriptElement {
+        return createElement("script", options) as HTMLScriptElement
+      }
+      def createSearchElement HTMLElement {
+        return createElement("search") as HTMLElement
+      }
+      def createSearchElement(options ElementCreationOptions) HTMLElement {
+        return createElement("search", options) as HTMLElement
+      }
+      def createSectionElement HTMLElement {
+        return createElement("section") as HTMLElement
+      }
+      def createSectionElement(options ElementCreationOptions) HTMLElement {
+        return createElement("section", options) as HTMLElement
+      }
+      def createSelectElement HTMLSelectElement {
+        return createElement("select") as HTMLSelectElement
+      }
+      def createSelectElement(options ElementCreationOptions) HTMLSelectElement {
+        return createElement("select", options) as HTMLSelectElement
+      }
+      def createSelectedContentElement HTMLSelectedContentElement {
+        return createElement("selectedcontent") as HTMLSelectedContentElement
+      }
+      def createSelectedContentElement(options ElementCreationOptions) HTMLSelectedContentElement {
+        return createElement("selectedcontent", options) as HTMLSelectedContentElement
+      }
+      def createSlotElement HTMLSlotElement {
+        return createElement("slot") as HTMLSlotElement
+      }
+      def createSlotElement(options ElementCreationOptions) HTMLSlotElement {
+        return createElement("slot", options) as HTMLSlotElement
+      }
+      def createSmallElement HTMLElement {
+        return createElement("small") as HTMLElement
+      }
+      def createSmallElement(options ElementCreationOptions) HTMLElement {
+        return createElement("small", options) as HTMLElement
+      }
+      def createSourceElement HTMLSourceElement {
+        return createElement("source") as HTMLSourceElement
+      }
+      def createSourceElement(options ElementCreationOptions) HTMLSourceElement {
+        return createElement("source", options) as HTMLSourceElement
+      }
+      def createSpacerElement HTMLUnknownElement {
+        return createElement("spacer") as HTMLUnknownElement
+      }
+      def createSpacerElement(options ElementCreationOptions) HTMLUnknownElement {
+        return createElement("spacer", options) as HTMLUnknownElement
+      }
+      def createSpanElement HTMLSpanElement {
+        return createElement("span") as HTMLSpanElement
+      }
+      def createSpanElement(options ElementCreationOptions) HTMLSpanElement {
+        return createElement("span", options) as HTMLSpanElement
+      }
+      def createStrikeElement HTMLElement {
+        return createElement("strike") as HTMLElement
+      }
+      def createStrikeElement(options ElementCreationOptions) HTMLElement {
+        return createElement("strike", options) as HTMLElement
+      }
+      def createStrongElement HTMLElement {
+        return createElement("strong") as HTMLElement
+      }
+      def createStrongElement(options ElementCreationOptions) HTMLElement {
+        return createElement("strong", options) as HTMLElement
+      }
+      def createStyleElement HTMLStyleElement {
+        return createElement("style") as HTMLStyleElement
+      }
+      def createStyleElement(options ElementCreationOptions) HTMLStyleElement {
+        return createElement("style", options) as HTMLStyleElement
+      }
+      def createSubElement HTMLElement {
+        return createElement("sub") as HTMLElement
+      }
+      def createSubElement(options ElementCreationOptions) HTMLElement {
+        return createElement("sub", options) as HTMLElement
+      }
+      def createSummaryElement HTMLElement {
+        return createElement("summary") as HTMLElement
+      }
+      def createSummaryElement(options ElementCreationOptions) HTMLElement {
+        return createElement("summary", options) as HTMLElement
+      }
+      def createSupElement HTMLElement {
+        return createElement("sup") as HTMLElement
+      }
+      def createSupElement(options ElementCreationOptions) HTMLElement {
+        return createElement("sup", options) as HTMLElement
+      }
+      def createTableElement HTMLTableElement {
+        return createElement("table") as HTMLTableElement
+      }
+      def createTableElement(options ElementCreationOptions) HTMLTableElement {
+        return createElement("table", options) as HTMLTableElement
+      }
+      def createTbodyElement HTMLTableSectionElement {
+        return createElement("tbody") as HTMLTableSectionElement
+      }
+      def createTbodyElement(options ElementCreationOptions) HTMLTableSectionElement {
+        return createElement("tbody", options) as HTMLTableSectionElement
+      }
+      def createTdElement HTMLTableCellElement {
+        return createElement("td") as HTMLTableCellElement
+      }
+      def createTdElement(options ElementCreationOptions) HTMLTableCellElement {
+        return createElement("td", options) as HTMLTableCellElement
+      }
+      def createTemplateElement HTMLTemplateElement {
+        return createElement("template") as HTMLTemplateElement
+      }
+      def createTemplateElement(options ElementCreationOptions) HTMLTemplateElement {
+        return createElement("template", options) as HTMLTemplateElement
+      }
+      def createTextAreaElement HTMLTextAreaElement {
+        return createElement("textarea") as HTMLTextAreaElement
+      }
+      def createTextAreaElement(options ElementCreationOptions) HTMLTextAreaElement {
+        return createElement("textarea", options) as HTMLTextAreaElement
+      }
+      def createTfootElement HTMLTableSectionElement {
+        return createElement("tfoot") as HTMLTableSectionElement
+      }
+      def createTfootElement(options ElementCreationOptions) HTMLTableSectionElement {
+        return createElement("tfoot", options) as HTMLTableSectionElement
+      }
+      def createThElement HTMLTableCellElement {
+        return createElement("th") as HTMLTableCellElement
+      }
+      def createThElement(options ElementCreationOptions) HTMLTableCellElement {
+        return createElement("th", options) as HTMLTableCellElement
+      }
+      def createTheadElement HTMLTableSectionElement {
+        return createElement("thead") as HTMLTableSectionElement
+      }
+      def createTheadElement(options ElementCreationOptions) HTMLTableSectionElement {
+        return createElement("thead", options) as HTMLTableSectionElement
+      }
+      def createTimeElement HTMLTimeElement {
+        return createElement("time") as HTMLTimeElement
+      }
+      def createTimeElement(options ElementCreationOptions) HTMLTimeElement {
+        return createElement("time", options) as HTMLTimeElement
+      }
+      def createTitleElement HTMLTitleElement {
+        return createElement("title") as HTMLTitleElement
+      }
+      def createTitleElement(options ElementCreationOptions) HTMLTitleElement {
+        return createElement("title", options) as HTMLTitleElement
+      }
+      def createTableRowElement HTMLTableRowElement {
+        return createElement("tr") as HTMLTableRowElement
+      }
+      def createTableRowElement(options ElementCreationOptions) HTMLTableRowElement {
+        return createElement("tr", options) as HTMLTableRowElement
+      }
+      def createTrackElement HTMLTrackElement {
+        return createElement("track") as HTMLTrackElement
+      }
+      def createTrackElement(options ElementCreationOptions) HTMLTrackElement {
+        return createElement("track", options) as HTMLTrackElement
+      }
+      def createTtElement HTMLElement {
+        return createElement("tt") as HTMLElement
+      }
+      def createTtElement(options ElementCreationOptions) HTMLElement {
+        return createElement("tt", options) as HTMLElement
+      }
+      def createUElement HTMLElement {
+        return createElement("u") as HTMLElement
+      }
+      def createUElement(options ElementCreationOptions) HTMLElement {
+        return createElement("u", options) as HTMLElement
+      }
+      def createUListElement HTMLUListElement {
+        return createElement("ul") as HTMLUListElement
+      }
+      def createUListElement(options ElementCreationOptions) HTMLUListElement {
+        return createElement("ul", options) as HTMLUListElement
+      }
+      def createVarElement HTMLElement {
+        return createElement("var") as HTMLElement
+      }
+      def createVarElement(options ElementCreationOptions) HTMLElement {
+        return createElement("var", options) as HTMLElement
+      }
+      def createVideoElement HTMLVideoElement {
+        return createElement("video") as HTMLVideoElement
+      }
+      def createVideoElement(options ElementCreationOptions) HTMLVideoElement {
+        return createElement("video", options) as HTMLVideoElement
+      }
+      def createWbrElement HTMLElement {
+        return createElement("wbr") as HTMLElement
+      }
+      def createWbrElement(options ElementCreationOptions) HTMLElement {
+        return createElement("wbr", options) as HTMLElement
+      }
+      def createXmpElement HTMLPreElement {
+        return createElement("xmp") as HTMLPreElement
+      }
+      def createXmpElement(options ElementCreationOptions) HTMLPreElement {
+        return createElement("xmp", options) as HTMLPreElement
+      }
+      def createElementImage HTMLImageElement {
+        return createImageElement
+      }
+      def createElementCanvas HTMLCanvasElement {
+        return createCanvasElement
+      }
+    }
+
+    class CSSStyleDeclaration {
+      var glyphOrientationHorizontal string
+      var kerning string
+      var msTransform string
+      var msTransformOrigin string
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    class HTMLCanvasElement {
+      def getContext2D CanvasRenderingContext2D {
+        return (self as dynamic).getContext("2d")
+      }
+      def getContext2D(options CanvasRenderingContext2DSettings) CanvasRenderingContext2D {
+        return (self as dynamic).getContext("2d", options)
+      }
+      def getContextBitmapRenderer ImageBitmapRenderingContext {
+        return (self as dynamic).getContext("bitmaprenderer")
+      }
+      def getContextBitmapRenderer(options ImageBitmapRenderingContextSettings) ImageBitmapRenderingContext {
+        return (self as dynamic).getContext("bitmaprenderer", options)
+      }
+      def getContextWebGL WebGLRenderingContext {
+        return (self as dynamic).getContext("webgl")
+      }
+      def getContextWebGL(options WebGLContextAttributes) WebGLRenderingContext {
+        return (self as dynamic).getContext("webgl", options)
+      }
+      def getContextWebGL2 WebGL2RenderingContext {
+        return (self as dynamic).getContext("webgl2")
+      }
+      def getContextWebGL2(options WebGLContextAttributes) WebGL2RenderingContext {
+        return (self as dynamic).getContext("webgl2", options)
+      }
+      def getContextWebGPU GPUCanvasContext {
+        return (self as dynamic).getContext("webgpu")
+      }
+    }
+  }
+
+  class OffscreenCanvas {
+    def getContext2D OffscreenCanvasRenderingContext2D {
+      return (self as dynamic).getContext("2d")
+    }
+    def getContext2D(options CanvasRenderingContext2DSettings) OffscreenCanvasRenderingContext2D {
+      return (self as dynamic).getContext("2d", options)
+    }
+    def getContextBitmapRenderer ImageBitmapRenderingContext {
+      return (self as dynamic).getContext("bitmaprenderer")
+    }
+    def getContextBitmapRenderer(options ImageBitmapRenderingContextSettings) ImageBitmapRenderingContext {
+      return (self as dynamic).getContext("bitmaprenderer", options)
+    }
+    def getContextWebGL WebGLRenderingContext {
+      return (self as dynamic).getContext("webgl")
+    }
+    def getContextWebGL(options WebGLContextAttributes) WebGLRenderingContext {
+      return (self as dynamic).getContext("webgl", options)
+    }
+    def getContextWebGL2 WebGL2RenderingContext {
+      return (self as dynamic).getContext("webgl2")
+    }
+    def getContextWebGL2(options WebGLContextAttributes) WebGL2RenderingContext {
+      return (self as dynamic).getContext("webgl2", options)
+    }
+    def getContextWebGPU GPUCanvasContext {
+      return (self as dynamic).getContext("webgpu")
+    }
+  }
+}

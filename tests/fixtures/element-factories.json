@@ -1,0 +1,9 @@
+{
+  "generator": "factories",
+  "elements": [
+    { "name": "script", "interface": "HTMLScriptElement" },
+    { "name": "h1", "interface": "HTMLHeadingElement" },
+    { "name": "h2", "interface": "HTMLHeadingElement" },
+    { "name": "old", "interface": "HTMLUnknownElement", "obsolete": true }
+  ]
+}

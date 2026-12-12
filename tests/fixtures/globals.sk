@@ -1,0 +1,19 @@
+# Generated from Window WebIDL by tools/generate.mjs; do not edit.
+if TARGET ==.JAVASCRIPT {
+  const window HTMLWindow = dynamic.globalThis.window
+
+  const document HTMLDocument = dynamic.globalThis.document
+
+  @import
+  def setTimeout(handler string, timeout int) int
+
+  @import
+  def setTimeout(handler string, timeout int, arguments dynamic) int
+  def setTimeout(handler string, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setTimeout.apply(dynamic.globalThis, args)
+  }
+}

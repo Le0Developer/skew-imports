@@ -1,0 +1,854 @@
+{
+  "a": {
+    "method": "createAnchorElement",
+    "type": "HTMLAnchorElement",
+    "obsolete": false,
+    "options": true
+  },
+  "abbr": {
+    "method": "createAbbrElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "acronym": {
+    "method": "createAcronymElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "address": {
+    "method": "createAddressElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "applet": {
+    "method": "createAppletElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "area": {
+    "method": "createAreaElement",
+    "type": "HTMLAreaElement",
+    "obsolete": false,
+    "options": true
+  },
+  "article": {
+    "method": "createArticleElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "aside": {
+    "method": "createAsideElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "audio": {
+    "method": "createAudioElement",
+    "type": "HTMLAudioElement",
+    "obsolete": false,
+    "options": true
+  },
+  "b": {
+    "method": "createBElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "base": {
+    "method": "createBaseElement",
+    "type": "HTMLBaseElement",
+    "obsolete": false,
+    "options": true
+  },
+  "basefont": {
+    "method": "createBasefontElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "bdi": {
+    "method": "createBdiElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "bdo": {
+    "method": "createBdoElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "bgsound": {
+    "method": "createBgsoundElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "big": {
+    "method": "createBigElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "blink": {
+    "method": "createBlinkElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "blockquote": {
+    "method": "createBlockquoteElement",
+    "type": "HTMLQuoteElement",
+    "obsolete": false,
+    "options": true
+  },
+  "body": {
+    "method": "createBodyElement",
+    "type": "HTMLBodyElement",
+    "obsolete": false,
+    "options": true
+  },
+  "br": {
+    "method": "createBRElement",
+    "type": "HTMLBRElement",
+    "obsolete": false,
+    "options": true
+  },
+  "button": {
+    "method": "createButtonElement",
+    "type": "HTMLButtonElement",
+    "obsolete": false,
+    "options": true
+  },
+  "canvas": {
+    "method": "createCanvasElement",
+    "type": "HTMLCanvasElement",
+    "obsolete": false,
+    "options": true
+  },
+  "caption": {
+    "method": "createTableCaptionElement",
+    "type": "HTMLTableCaptionElement",
+    "obsolete": false,
+    "options": true
+  },
+  "center": {
+    "method": "createCenterElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "cite": {
+    "method": "createCiteElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "code": {
+    "method": "createCodeElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "col": {
+    "method": "createColElement",
+    "type": "HTMLTableColElement",
+    "obsolete": false,
+    "options": true
+  },
+  "colgroup": {
+    "method": "createColgroupElement",
+    "type": "HTMLTableColElement",
+    "obsolete": false,
+    "options": true
+  },
+  "data": {
+    "method": "createDataElement",
+    "type": "HTMLDataElement",
+    "obsolete": false,
+    "options": true
+  },
+  "datalist": {
+    "method": "createDataListElement",
+    "type": "HTMLDataListElement",
+    "obsolete": false,
+    "options": true
+  },
+  "dd": {
+    "method": "createDdElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "del": {
+    "method": "createDelElement",
+    "type": "HTMLModElement",
+    "obsolete": false,
+    "options": true
+  },
+  "details": {
+    "method": "createDetailsElement",
+    "type": "HTMLDetailsElement",
+    "obsolete": false,
+    "options": true
+  },
+  "dfn": {
+    "method": "createDfnElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "dialog": {
+    "method": "createDialogElement",
+    "type": "HTMLDialogElement",
+    "obsolete": false,
+    "options": true
+  },
+  "dir": {
+    "method": "createDirectoryElement",
+    "type": "HTMLDirectoryElement",
+    "obsolete": true,
+    "options": true
+  },
+  "div": {
+    "method": "createDivElement",
+    "type": "HTMLDivElement",
+    "obsolete": false,
+    "options": true
+  },
+  "dl": {
+    "method": "createDListElement",
+    "type": "HTMLDListElement",
+    "obsolete": false,
+    "options": true
+  },
+  "dt": {
+    "method": "createDtElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "em": {
+    "method": "createEmElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "embed": {
+    "method": "createEmbedElement",
+    "type": "HTMLEmbedElement",
+    "obsolete": false,
+    "options": true
+  },
+  "fieldset": {
+    "method": "createFieldSetElement",
+    "type": "HTMLFieldSetElement",
+    "obsolete": false,
+    "options": true
+  },
+  "figcaption": {
+    "method": "createFigcaptionElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "figure": {
+    "method": "createFigureElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "font": {
+    "method": "createFontElement",
+    "type": "HTMLFontElement",
+    "obsolete": true,
+    "options": true
+  },
+  "footer": {
+    "method": "createFooterElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "form": {
+    "method": "createFormElement",
+    "type": "HTMLFormElement",
+    "obsolete": false,
+    "options": true
+  },
+  "frame": {
+    "method": "createFrameElement",
+    "type": "HTMLFrameElement",
+    "obsolete": true,
+    "options": true
+  },
+  "frameset": {
+    "method": "createFrameSetElement",
+    "type": "HTMLFrameSetElement",
+    "obsolete": true,
+    "options": true
+  },
+  "h1": {
+    "method": "createH1Element",
+    "type": "HTMLHeadingElement",
+    "obsolete": false,
+    "options": true
+  },
+  "h2": {
+    "method": "createH2Element",
+    "type": "HTMLHeadingElement",
+    "obsolete": false,
+    "options": true
+  },
+  "h3": {
+    "method": "createH3Element",
+    "type": "HTMLHeadingElement",
+    "obsolete": false,
+    "options": true
+  },
+  "h4": {
+    "method": "createH4Element",
+    "type": "HTMLHeadingElement",
+    "obsolete": false,
+    "options": true
+  },
+  "h5": {
+    "method": "createH5Element",
+    "type": "HTMLHeadingElement",
+    "obsolete": false,
+    "options": true
+  },
+  "h6": {
+    "method": "createH6Element",
+    "type": "HTMLHeadingElement",
+    "obsolete": false,
+    "options": true
+  },
+  "head": {
+    "method": "createHeadElement",
+    "type": "HTMLHeadElement",
+    "obsolete": false,
+    "options": true
+  },
+  "header": {
+    "method": "createHeaderElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "hgroup": {
+    "method": "createHgroupElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "hr": {
+    "method": "createHRElement",
+    "type": "HTMLHRElement",
+    "obsolete": false,
+    "options": true
+  },
+  "html": {
+    "method": "createHtmlElement",
+    "type": "HTMLHtmlElement",
+    "obsolete": false,
+    "options": true
+  },
+  "i": {
+    "method": "createIElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "iframe": {
+    "method": "createIFrameElement",
+    "type": "HTMLIFrameElement",
+    "obsolete": false,
+    "options": true
+  },
+  "img": {
+    "method": "createImageElement",
+    "type": "HTMLImageElement",
+    "obsolete": false,
+    "options": true
+  },
+  "input": {
+    "method": "createInputElement",
+    "type": "HTMLInputElement",
+    "obsolete": false,
+    "options": true
+  },
+  "ins": {
+    "method": "createInsElement",
+    "type": "HTMLModElement",
+    "obsolete": false,
+    "options": true
+  },
+  "isindex": {
+    "method": "createIsindexElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "kbd": {
+    "method": "createKbdElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "keygen": {
+    "method": "createKeygenElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "label": {
+    "method": "createLabelElement",
+    "type": "HTMLLabelElement",
+    "obsolete": false,
+    "options": true
+  },
+  "legend": {
+    "method": "createLegendElement",
+    "type": "HTMLLegendElement",
+    "obsolete": false,
+    "options": true
+  },
+  "li": {
+    "method": "createLIElement",
+    "type": "HTMLLIElement",
+    "obsolete": false,
+    "options": true
+  },
+  "link": {
+    "method": "createLinkElement",
+    "type": "HTMLLinkElement",
+    "obsolete": false,
+    "options": true
+  },
+  "listing": {
+    "method": "createListingElement",
+    "type": "HTMLPreElement",
+    "obsolete": true,
+    "options": true
+  },
+  "main": {
+    "method": "createMainElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "map": {
+    "method": "createMapElement",
+    "type": "HTMLMapElement",
+    "obsolete": false,
+    "options": true
+  },
+  "mark": {
+    "method": "createMarkElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "marquee": {
+    "method": "createMarqueeElement",
+    "type": "HTMLMarqueeElement",
+    "obsolete": true,
+    "options": true
+  },
+  "menu": {
+    "method": "createMenuElement",
+    "type": "HTMLMenuElement",
+    "obsolete": false,
+    "options": true
+  },
+  "menuitem": {
+    "method": "createMenuitemElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "meta": {
+    "method": "createMetaElement",
+    "type": "HTMLMetaElement",
+    "obsolete": false,
+    "options": true
+  },
+  "meter": {
+    "method": "createMeterElement",
+    "type": "HTMLMeterElement",
+    "obsolete": false,
+    "options": true
+  },
+  "multicol": {
+    "method": "createMulticolElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "nav": {
+    "method": "createNavElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "nextid": {
+    "method": "createNextidElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "nobr": {
+    "method": "createNobrElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "noembed": {
+    "method": "createNoembedElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "noframes": {
+    "method": "createNoframesElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "noscript": {
+    "method": "createNoscriptElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "object": {
+    "method": "createObjectElement",
+    "type": "HTMLObjectElement",
+    "obsolete": false,
+    "options": true
+  },
+  "ol": {
+    "method": "createOListElement",
+    "type": "HTMLOListElement",
+    "obsolete": false,
+    "options": true
+  },
+  "optgroup": {
+    "method": "createOptGroupElement",
+    "type": "HTMLOptGroupElement",
+    "obsolete": false,
+    "options": true
+  },
+  "option": {
+    "method": "createOptionElement",
+    "type": "HTMLOptionElement",
+    "obsolete": false,
+    "options": true
+  },
+  "output": {
+    "method": "createOutputElement",
+    "type": "HTMLOutputElement",
+    "obsolete": false,
+    "options": true
+  },
+  "p": {
+    "method": "createParagraphElement",
+    "type": "HTMLParagraphElement",
+    "obsolete": false,
+    "options": true
+  },
+  "param": {
+    "method": "createParamElement",
+    "type": "HTMLParamElement",
+    "obsolete": true,
+    "options": true
+  },
+  "picture": {
+    "method": "createPictureElement",
+    "type": "HTMLPictureElement",
+    "obsolete": false,
+    "options": true
+  },
+  "plaintext": {
+    "method": "createPlaintextElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "pre": {
+    "method": "createPreElement",
+    "type": "HTMLPreElement",
+    "obsolete": false,
+    "options": true
+  },
+  "progress": {
+    "method": "createProgressElement",
+    "type": "HTMLProgressElement",
+    "obsolete": false,
+    "options": true
+  },
+  "q": {
+    "method": "createQElement",
+    "type": "HTMLQuoteElement",
+    "obsolete": false,
+    "options": true
+  },
+  "rb": {
+    "method": "createRbElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "rp": {
+    "method": "createRpElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "rt": {
+    "method": "createRtElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "rtc": {
+    "method": "createRtcElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "ruby": {
+    "method": "createRubyElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "s": {
+    "method": "createSElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "samp": {
+    "method": "createSampElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "script": {
+    "method": "createScriptElement",
+    "type": "HTMLScriptElement",
+    "obsolete": false,
+    "options": true
+  },
+  "search": {
+    "method": "createSearchElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "section": {
+    "method": "createSectionElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "select": {
+    "method": "createSelectElement",
+    "type": "HTMLSelectElement",
+    "obsolete": false,
+    "options": true
+  },
+  "selectedcontent": {
+    "method": "createSelectedContentElement",
+    "type": "HTMLSelectedContentElement",
+    "obsolete": false,
+    "options": true
+  },
+  "slot": {
+    "method": "createSlotElement",
+    "type": "HTMLSlotElement",
+    "obsolete": false,
+    "options": true
+  },
+  "small": {
+    "method": "createSmallElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "source": {
+    "method": "createSourceElement",
+    "type": "HTMLSourceElement",
+    "obsolete": false,
+    "options": true
+  },
+  "spacer": {
+    "method": "createSpacerElement",
+    "type": "HTMLUnknownElement",
+    "obsolete": true,
+    "options": true
+  },
+  "span": {
+    "method": "createSpanElement",
+    "type": "HTMLSpanElement",
+    "obsolete": false,
+    "options": true
+  },
+  "strike": {
+    "method": "createStrikeElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "strong": {
+    "method": "createStrongElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "style": {
+    "method": "createStyleElement",
+    "type": "HTMLStyleElement",
+    "obsolete": false,
+    "options": true
+  },
+  "sub": {
+    "method": "createSubElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "summary": {
+    "method": "createSummaryElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "sup": {
+    "method": "createSupElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "table": {
+    "method": "createTableElement",
+    "type": "HTMLTableElement",
+    "obsolete": false,
+    "options": true
+  },
+  "tbody": {
+    "method": "createTbodyElement",
+    "type": "HTMLTableSectionElement",
+    "obsolete": false,
+    "options": true
+  },
+  "td": {
+    "method": "createTdElement",
+    "type": "HTMLTableCellElement",
+    "obsolete": false,
+    "options": true
+  },
+  "template": {
+    "method": "createTemplateElement",
+    "type": "HTMLTemplateElement",
+    "obsolete": false,
+    "options": true
+  },
+  "textarea": {
+    "method": "createTextAreaElement",
+    "type": "HTMLTextAreaElement",
+    "obsolete": false,
+    "options": true
+  },
+  "tfoot": {
+    "method": "createTfootElement",
+    "type": "HTMLTableSectionElement",
+    "obsolete": false,
+    "options": true
+  },
+  "th": {
+    "method": "createThElement",
+    "type": "HTMLTableCellElement",
+    "obsolete": false,
+    "options": true
+  },
+  "thead": {
+    "method": "createTheadElement",
+    "type": "HTMLTableSectionElement",
+    "obsolete": false,
+    "options": true
+  },
+  "time": {
+    "method": "createTimeElement",
+    "type": "HTMLTimeElement",
+    "obsolete": false,
+    "options": true
+  },
+  "title": {
+    "method": "createTitleElement",
+    "type": "HTMLTitleElement",
+    "obsolete": false,
+    "options": true
+  },
+  "tr": {
+    "method": "createTableRowElement",
+    "type": "HTMLTableRowElement",
+    "obsolete": false,
+    "options": true
+  },
+  "track": {
+    "method": "createTrackElement",
+    "type": "HTMLTrackElement",
+    "obsolete": false,
+    "options": true
+  },
+  "tt": {
+    "method": "createTtElement",
+    "type": "HTMLElement",
+    "obsolete": true,
+    "options": true
+  },
+  "u": {
+    "method": "createUElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "ul": {
+    "method": "createUListElement",
+    "type": "HTMLUListElement",
+    "obsolete": false,
+    "options": true
+  },
+  "var": {
+    "method": "createVarElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "video": {
+    "method": "createVideoElement",
+    "type": "HTMLVideoElement",
+    "obsolete": false,
+    "options": true
+  },
+  "wbr": {
+    "method": "createWbrElement",
+    "type": "HTMLElement",
+    "obsolete": false,
+    "options": true
+  },
+  "xmp": {
+    "method": "createXmpElement",
+    "type": "HTMLPreElement",
+    "obsolete": true,
+    "options": true
+  }
+}

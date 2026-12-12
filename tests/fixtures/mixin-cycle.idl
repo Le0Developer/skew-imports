@@ -1,0 +1,4 @@
+interface mixin A {};
+interface mixin B {};
+A includes B;
+B includes A;

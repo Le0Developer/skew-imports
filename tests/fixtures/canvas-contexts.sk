@@ -1,0 +1,11 @@
+if TARGET ==.JAVASCRIPT {
+
+  class HTMLCanvasElement {
+    def getContext2D CanvasRenderingContext2D {
+      return (self as dynamic).getContext("2d")
+    }
+    def getContext2D(options CanvasRenderingContext2DSettings) CanvasRenderingContext2D {
+      return (self as dynamic).getContext("2d", options)
+    }
+  }
+}

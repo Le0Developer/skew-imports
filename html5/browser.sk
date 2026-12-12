@@ -1,502 +1,2522 @@
-if TARGET == .JAVASCRIPT {
-  var window HTMLWindow = dynamic.this.window
-  var document HTMLDocument = dynamic.this.document
+# Generated from WebIDL global scopes by tools/generate.mjs; do not edit.
+if TARGET ==.JAVASCRIPT {
 
-  @import {
-    var innerWidth int
-    var innerHeight int
-    var devicePixelRatio double
-    var performance HTMLPerformance
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def addEventListener(type string, callback EventListener)
 
-    type AnimationFrame = int
-    def requestAnimationFrame(callback fn()) AnimationFrame
-    def cancelAnimationFrame(frame AnimationFrame)
+    @import
+    def addEventListener(type string, callback fn(HTMLEvent))
 
+    @import
+    def addEventListener(type string, callback fn())
+
+    @import
+    def addEventListener(type string, callback fn(HTMLKeyboardEvent))
+
+    @import
+    def addEventListener(type string, callback fn(HTMLMouseEvent))
+
+    @import
+    def addEventListener(type string, callback fn(HTMLTouchEvent))
+
+    @import
+    def addEventListener(type string, callback fn(HTMLWheelEvent))
+
+    @import
+    def addEventListener(type string, callback EventListener, options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback EventListener, options bool)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLEvent), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLEvent), options bool)
+
+    @import
+    def addEventListener(type string, callback fn(), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(), options bool)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLKeyboardEvent), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLKeyboardEvent), options bool)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLMouseEvent), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLMouseEvent), options bool)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLTouchEvent), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLTouchEvent), options bool)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLWheelEvent), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLWheelEvent), options bool)
+
+    @import
+    def addEventListener(type string, callback EventListener, options JSOptional<AddEventListenerOptionsOrBool>)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def removeEventListener(type string, callback EventListener)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLEvent))
+
+    @import
+    def removeEventListener(type string, callback fn())
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLKeyboardEvent))
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLMouseEvent))
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLTouchEvent))
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLWheelEvent))
+
+    @import
+    def removeEventListener(type string, callback EventListener, options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback EventListener, options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLEvent), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLEvent), options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(), options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLKeyboardEvent), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLKeyboardEvent), options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLMouseEvent), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLMouseEvent), options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLTouchEvent), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLTouchEvent), options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLWheelEvent), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLWheelEvent), options bool)
+
+    @import
+    def removeEventListener(type string, callback EventListener, options JSOptional<EventListenerOptionsOrBool>)
+  }
+
+  @import
+  def dispatchEvent(event HTMLEvent) bool
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def getComputedStyle(elt Element) CSSStyleProperties
+
+    @import
+    def getComputedStyle(elt Element, pseudoElt string) CSSStyleProperties
+
+    @import
+    def getComputedStyle(elt Element, pseudoElt JSOptional<string>) CSSStyleProperties
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def matchMedia(query string) MediaQueryList
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const screen Screen
+    def screen=(value dynamic) {
+      dynamic.globalThis["screen"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const visualViewport VisualViewport
+    def visualViewport=(value dynamic) {
+      dynamic.globalThis["visualViewport"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def moveTo(x int, y int)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def moveBy(x int, y int)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def resizeTo(width int, height int)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def resizeBy(x int, y int)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const innerWidth int
+    def innerWidth=(value dynamic) {
+      dynamic.globalThis["innerWidth"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const innerHeight int
+    def innerHeight=(value dynamic) {
+      dynamic.globalThis["innerHeight"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const scrollX double
+    def scrollX=(value dynamic) {
+      dynamic.globalThis["scrollX"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const pageXOffset double
+    def pageXOffset=(value dynamic) {
+      dynamic.globalThis["pageXOffset"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const scrollY double
+    def scrollY=(value dynamic) {
+      dynamic.globalThis["scrollY"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const pageYOffset double
+    def pageYOffset=(value dynamic) {
+      dynamic.globalThis["pageYOffset"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def scroll JSPromise<ScrollResult>
+
+    @import
+    def scroll(options ScrollToOptions) JSPromise<ScrollResult>
+
+    @import
+    def scroll(options JSOptional<ScrollToOptions>) JSPromise<ScrollResult>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def scroll(x double, y double) JSPromise<ScrollResult>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def scrollTo JSPromise<ScrollResult>
+
+    @import
+    def scrollTo(options ScrollToOptions) JSPromise<ScrollResult>
+
+    @import
+    def scrollTo(options JSOptional<ScrollToOptions>) JSPromise<ScrollResult>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def scrollTo(x double, y double) JSPromise<ScrollResult>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def scrollBy JSPromise<ScrollResult>
+
+    @import
+    def scrollBy(options ScrollToOptions) JSPromise<ScrollResult>
+
+    @import
+    def scrollBy(options JSOptional<ScrollToOptions>) JSPromise<ScrollResult>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def scrollBy(x double, y double) JSPromise<ScrollResult>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const screenX int
+    def screenX=(value dynamic) {
+      dynamic.globalThis["screenX"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const screenLeft int
+    def screenLeft=(value dynamic) {
+      dynamic.globalThis["screenLeft"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const screenY int
+    def screenY=(value dynamic) {
+      dynamic.globalThis["screenY"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const screenTop int
+    def screenTop=(value dynamic) {
+      dynamic.globalThis["screenTop"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const outerWidth int
+    def outerWidth=(value dynamic) {
+      dynamic.globalThis["outerWidth"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const outerHeight int
+    def outerHeight=(value dynamic) {
+      dynamic.globalThis["outerHeight"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const devicePixelRatio double
+    def devicePixelRatio=(value dynamic) {
+      dynamic.globalThis["devicePixelRatio"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    def eventAsHTMLEvent HTMLEvent {
+      var result dynamic = dynamic.globalThis["event"]
+      assert(result == null || HTML.instanceOf(result, "Event"))
+      return result
+    }
+    def eventIsHTMLEvent bool {
+      return dynamic.globalThis["event"] == null || HTML.instanceOf(dynamic.globalThis["event"], "Event")
+    }
+    def eventAsUndefined {
+      var result dynamic = dynamic.globalThis["event"]
+      assert(dynamic.typeof(result) == "undefined")
+    }
+    def eventIsUndefined bool {
+      return dynamic.typeof(dynamic.globalThis["event"]) == "undefined"
+    }
+    def event=(value dynamic) {
+      dynamic.globalThis["event"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def fetchLater(input Request) FetchLaterResult
+
+    @import
+    def fetchLater(input string) FetchLaterResult
+
+    @import
+    def fetchLater(input Request, init DeferredRequestInit) FetchLaterResult
+
+    @import
+    def fetchLater(input string, init DeferredRequestInit) FetchLaterResult
+
+    @import
+    def fetchLater(input RequestInfo, init JSOptional<DeferredRequestInit>) FetchLaterResult
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    const window HTMLWindow = dynamic.globalThis.window
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    @rename("self")
+    const selfValue HTMLWindow
+    def selfValue=(value dynamic) {
+      dynamic.globalThis["self"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    const document HTMLDocument = dynamic.globalThis.document
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var name string
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const location Location
+    def location=(value string) {
+      dynamic.globalThis["location"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const history History
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const navigation Navigation
+    def navigation=(value dynamic) {
+      dynamic.globalThis["navigation"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const customElements CustomElementRegistry
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const locationbar BarProp
+    def locationbar=(value dynamic) {
+      dynamic.globalThis["locationbar"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const menubar BarProp
+    def menubar=(value dynamic) {
+      dynamic.globalThis["menubar"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const personalbar BarProp
+    def personalbar=(value dynamic) {
+      dynamic.globalThis["personalbar"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const scrollbars BarProp
+    def scrollbars=(value dynamic) {
+      dynamic.globalThis["scrollbars"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const statusbar BarProp
+    def statusbar=(value dynamic) {
+      dynamic.globalThis["statusbar"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const toolbar BarProp
+    def toolbar=(value dynamic) {
+      dynamic.globalThis["toolbar"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var status string
+  }
+
+  if WEB_CONTEXT ==.WINDOW || WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER {
+    @import
+    def close
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const closed bool
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def stop
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def focus
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def blur
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const frames HTMLWindow
+    def frames=(value dynamic) {
+      dynamic.globalThis["frames"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const length int
+    def length=(value dynamic) {
+      dynamic.globalThis["length"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const top HTMLWindow
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var opener dynamic
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const parent HTMLWindow
+    def parent=(value dynamic) {
+      dynamic.globalThis["parent"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const frameElement Element
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def open HTMLWindow
+
+    @import
+    def open(url string) HTMLWindow
+
+    @import
+    def open(url string, target string) HTMLWindow
+
+    @import
+    def open(url string, target string, features string) HTMLWindow
+
+    @import
+    def open(url JSOptional<string>, target JSOptional<string>, features JSOptional<string>) HTMLWindow
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const navigator Navigator
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const clientInformation Navigator
+    def clientInformation=(value dynamic) {
+      dynamic.globalThis["clientInformation"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const originAgentCluster bool
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def alert
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
     def alert(message string)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def confirm bool
+
+    @import
     def confirm(message string) bool
+
+    @import
+    def confirm(message JSOptional<string>) bool
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def prompt string
+
+    @import
+    def prompt(message string) string
+
+    @import
     def prompt(message string, defaultValue string) string
 
-    class FormData {
-      def append(name string, value string)
-      def append(name string, value string, filename string)
-    }
+    @import
+    def prompt(message JSOptional<string>, defaultValue JSOptional<string>) string
+  }
 
-    namespace URL {
-      def createObjectURL(blob Blob) string
-      def revokeObjectURL(url string)
-    }
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def print
+  }
 
-    class Blob {
-      const size int
-      const type string
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def postMessage(message dynamic, targetOrigin string)
 
-      def new(parts List<ArrayBuffer>)
-      def new(parts List<Uint8Array>)
-      def new(parts List<Blob>)
-      def new(parts List<string>)
-      def new(parts List<ArrayBuffer>, options dynamic)
-      def new(parts List<Uint8Array>, options dynamic)
-      def new(parts List<Blob>, options dynamic)
-      def new(parts List<string>, options dynamic)
+    @import
+    def postMessage(message dynamic, targetOrigin string, transfer List<dynamic>)
 
-      def slice(start int) Blob
-      def slice(start int, end int) Blob
-      def slice(start int, end int, contentType string) Blob
-    }
+    @import
+    def postMessage(message dynamic, targetOrigin string, transfer JSOptional < List < dynamic >>)
+  }
 
-    class HTMLFile : Blob {
-      const name string
-      const lastModified double
-    }
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def postMessage(message dynamic)
 
-    class FileReader {
-      const readyState int
-      const error Error
+    @import
+    def postMessage(message dynamic, options WindowPostMessageOptions)
 
-      # states
-      const EMPTY = 0
-      const LOADING = 1
-      const DONE = 2
+    @import
+    def postMessage(message dynamic, options JSOptional<WindowPostMessageOptions>)
+  }
 
-      def new
-      def abort
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def captureEvents
+  }
 
-      # async read methods
-      def readAsArrayBuffer(blob Blob)
-      def readAsText(blob Blob)
-      def readAsText(blob Blob, label string)
-      def readAsDataURL(blob Blob)
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def releaseEvents
+  }
 
-      # event handler attributes
-      var onloadstart fn()
-      var onprogress fn()
-      var onload fn()
-      var onabort fn()
-      var onerror fn()
-      var onloadend fn()
-
-      def resultAsArrayBuffer ArrayBuffer {
-        assert((self as dynamic).result is ArrayBuffer)
-        return (self as dynamic).result
-      }
-
-      def resultAsString string {
-        assert((self as dynamic).result is string)
-        return (self as dynamic).result
-      }
-    }
-
-    class HTMLPerformance {
-      def now double {
-        return (self as dynamic) && (self as dynamic).now ? (self as dynamic).now() : +dynamic.Date.new()
-      }
-    }
-
-    class HTMLWindow {
-      def addEventListener(type string, listener fn()) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLEvent)) { HTML.on(self, type, listener) }
-      def removeEventListener(type string, listener fn()) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLEvent)) { HTML.off(self, type, listener) }
-    }
-
-    class HTMLDocument {
-      const head HTMLElement
-      const body HTMLElement
-      const hidden bool
-
-      var title string
-
-      def createElement(tag string) HTMLElement
-      def createElementImage HTMLImageElement { return dynamic.Image.new() }
-      def createElementCanvas HTMLCanvasElement { return createElement("canvas") as HTMLCanvasElement }
-      def getElementById(id string) HTMLElement
-      def querySelector(selector string) HTMLElement
-      def querySelectorAll(selectors string) List<HTMLElement> { return HTML.asList<HTMLElement>((self as dynamic).querySelectorAll(selectors)) }
-      def getElementsByClassName(className string) List<HTMLElement> { return HTML.asList<HTMLElement>((self as dynamic).getElementsByClassName(className)) }
-
-      def addEventListener(type string, listener fn()) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLKeyboardEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLMouseEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLTouchEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLWheelEvent)) { HTML.on(self, type, listener) }
-
-      def removeEventListener(type string, listener fn()) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLMouseEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLTouchEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLKeyboardEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLWheelEvent)) { HTML.off(self, type, listener) }
-    }
-
-    class HTMLEvent {
-      const bubbles bool
-      const cancelable bool
-      const cancelBubble bool
-      const currentTarget HTMLElement
-      const defaultPrevented bool
-      const eventPhase int
-      const srcElement HTMLElement
-      const target HTMLElement
-      const timeStamp double
-      const type string
-
-      def stopPropagation
-      def stopImmediatePropagation
-      def preventDefault { HTML.preventDefault(self) }
-    }
-
-    class HTMLDataTransfer {
-      const effectAllowed string
-      const dropEffect string
-      def types List<string> { return HTML.asList<string>((self as dynamic).types) }
-      def files List<HTMLFile> { return HTML.asList<HTMLFile>((self as dynamic).files) }
-      def clearData bool
-      def clearData(format string) bool
-      def setData(format string, data string) bool
-      def getData(format string) string
-    }
-
-    class HTMLMouseEvent : HTMLEvent {
-      const altKey bool
-      const button int
-      const buttons int
-      const clientX int
-      const clientY int
-      const ctrlKey bool
-      const fromElement HTMLElement
-      const layerX int
-      const layerY int
-      const metaKey bool
-      const offsetX int
-      const offsetY int
-      const pageX int
-      const pageY int
-      const relatedTarget HTMLElement
-      const screenX int
-      const screenY int
-      const shiftKey bool
-      const toElement HTMLElement
-      const which int
-      const x int
-      const y int
-      const dataTransfer HTMLDataTransfer
-    }
-
-    class HTMLTouch {
-      const identifier int
-      const screenX int
-      const screenY int
-      const clientX int
-      const clientY int
-      const pageX int
-      const pageY int
-    }
-
-    class HTMLTouchEvent : HTMLEvent {
-      def touches List<HTMLTouch> { return HTML.asList<HTMLTouch>((self as dynamic).touches) }
-      def targetTouches List<HTMLTouch> { return HTML.asList<HTMLTouch>((self as dynamic).targetTouches) }
-      def changedTouches List<HTMLTouch> { return HTML.asList<HTMLTouch>((self as dynamic).changedTouches) }
-    }
-
-    class HTMLKeyboardEvent : HTMLEvent {
-      const altKey bool
-      const char string
-      const charCode int
-      const ctrlKey bool
-      const key string
-      const keyCode int
-      const locale string
-      const location int
-      const metaKey bool
-      const repeat bool
-      const shiftKey bool
-      const which int
-    }
-
-    class HTMLWheelEvent : HTMLMouseEvent {
-      const deltaMode int
-      const deltaX double
-      const deltaY double
-      const deltaZ double
-    }
-
-    class HTMLElement {
-      def appendChild(node HTMLElement)
-      def insertBefore(node HTMLElement, child HTMLElement)
-      def replaceChild(node HTMLElement, child HTMLElement)
-      def removeChild(node HTMLElement)
-
-      def addEventListener(type string, listener fn()) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLKeyboardEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLMouseEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLTouchEvent)) { HTML.on(self, type, listener) }
-      def addEventListener(type string, listener fn(HTMLWheelEvent)) { HTML.on(self, type, listener) }
-
-      def removeEventListener(type string, listener fn()) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLKeyboardEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLMouseEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLTouchEvent)) { HTML.off(self, type, listener) }
-      def removeEventListener(type string, listener fn(HTMLWheelEvent)) { HTML.off(self, type, listener) }
-
-      def focus
-      def blur
-      def click
-
-      const firstChild HTMLElement
-      const lastChild HTMLElement
-      const nextSibling HTMLElement
-      const parentNode HTMLElement
-      const previousSibling HTMLElement
-      const offsetParent HTMLElement
-
-      var textContent string
-      var innerHTML string
-      var className string
-
-      const nodeType int
-      const nodeName string
-      const style CSSStyleDeclaration
-      const offsetLeft int
-      const offsetTop int
-    }
-
-    class HTMLImageElement : HTMLElement {
-      var src string
-      var onload fn()
-      var onerror fn()
-      const width int
-      const height int
-      const naturalWidth int
-      const naturalHeight int
-    }
-
-    class HTMLVideoElement : HTMLElement {
-      var src string
-      const width int
-      const height int
-      const videoWidth int
-      const videoHeight int
-    }
-
-    class HTMLCanvasElement : HTMLElement {
-      var width int
-      var height int
-      def toDataURL string
-    }
-
-    class CSSStyleDeclaration {
-      var alignmentBaseline string
-      var background string
-      var backgroundAttachment string
-      var backgroundClip string
-      var backgroundColor string
-      var backgroundImage string
-      var backgroundOrigin string
-      var backgroundPosition string
-      var backgroundRepeat string
-      var backgroundSize string
-      var baselineShift string
-      var border string
-      var borderBottom string
-      var borderBottomColor string
-      var borderBottomLeftRadius string
-      var borderBottomRightRadius string
-      var borderBottomStyle string
-      var borderBottomWidth string
-      var borderCollapse string
-      var borderColor string
-      var borderLeft string
-      var borderLeftColor string
-      var borderLeftStyle string
-      var borderLeftWidth string
-      var borderRadius string
-      var borderRight string
-      var borderRightColor string
-      var borderRightStyle string
-      var borderRightWidth string
-      var borderSpacing string
-      var borderStyle string
-      var borderTop string
-      var borderTopColor string
-      var borderTopLeftRadius string
-      var borderTopRightRadius string
-      var borderTopStyle string
-      var borderTopWidth string
-      var borderWidth string
-      var bottom string
-      var boxShadow string
-      var boxSizing string
-      var captionSide string
-      var clear string
-      var clip string
-      var clipPath string
-      var clipRule string
-      var color string
-      var content string
-      var counterIncrement string
-      var counterReset string
-      var cssFloat string
-      var cssText string
-      var cursor string
-      var direction string
-      var display string
-      var dominantBaseline string
-      var emptyCells string
-      var fill string
-      var fillOpacity string
-      var fillRule string
-      var font string
-      var fontFamily string
-      var fontSize string
-      var fontSizeAdjust string
-      var fontStretch string
-      var fontStyle string
-      var fontVariant string
-      var fontWeight string
-      var glyphOrientationHorizontal string
-      var glyphOrientationVertical string
-      var height string
-      var kerning string
-      var left string
-      var letterSpacing string
-      var lineHeight string
-      var listStyle string
-      var listStyleImage string
-      var listStylePosition string
-      var listStyleType string
-      var margin string
-      var marginBottom string
-      var marginLeft string
-      var marginRight string
-      var marginTop string
-      var marker string
-      var markerEnd string
-      var markerMid string
-      var markerStart string
-      var mask string
-      var maxHeight string
-      var maxWidth string
-      var minHeight string
-      var minWidth string
-      var msTransform string
-      var msTransformOrigin string
-      var opacity string
-      var orphans string
-      var outline string
-      var outlineColor string
-      var outlineStyle string
-      var outlineWidth string
-      var overflow string
-      var overflowX string
-      var overflowY string
-      var padding string
-      var paddingBottom string
-      var paddingLeft string
-      var paddingRight string
-      var paddingTop string
-      var pageBreakAfter string
-      var pageBreakBefore string
-      var pageBreakInside string
-      var pointerEvents string
-      var position string
-      var quotes string
-      var right string
-      var rubyAlign string
-      var rubyOverhang string
-      var rubyPosition string
-      var stopColor string
-      var stopOpacity string
-      var stroke string
-      var strokeDasharray string
-      var strokeDashoffset string
-      var strokeLinecap string
-      var strokeLinejoin string
-      var strokeMiterlimit string
-      var strokeOpacity string
-      var strokeWidth string
-      var tableLayout string
-      var textAlign string
-      var textAlignLast string
-      var textAnchor string
-      var textDecoration string
-      var textIndent string
-      var textJustify string
-      var textOverflow string
-      var textTransform string
-      var textUnderlinePosition string
-      var top string
-      var unicodeBidi string
-      var verticalAlign string
-      var visibility string
-      var whiteSpace string
-      var widows string
-      var width string
-      var wordBreak string
-      var wordSpacing string
-      var wordWrap string
-      var zIndex string
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const external External
+    def external=(value dynamic) {
+      dynamic.globalThis["external"] = value
     }
   }
 
-  class HTMLElement {
-    const ELEMENT_NODE = 1
-    const ATTRIBUTE_NODE = 2 # historical
-    const TEXT_NODE = 3
-    const CDATA_SECTION_NODE = 4 # historical
-    const ENTITY_REFERENCE_NODE = 5 # historical
-    const ENTITY_NODE = 6 # historical
-    const PROCESSING_INSTRUCTION_NODE = 7
-    const COMMENT_NODE = 8
-    const DOCUMENT_NODE = 9
-    const DOCUMENT_TYPE_NODE = 10
-    const DOCUMENT_FRAGMENT_NODE = 11
-    const NOTATION_NODE = 12 # historical
-  }
-
-  class HTMLEvent {
-    const CAPTURING_PHASE = 1
-    const AT_TARGET = 2
-    const BUBBLING_PHASE = 3
-  }
-
-  class HTMLKeyboardEvent {
-    const DOM_KEY_LOCATION_STANDARD = 0
-    const DOM_KEY_LOCATION_LEFT = 1
-    const DOM_KEY_LOCATION_RIGHT = 2
-    const DOM_KEY_LOCATION_NUMPAD = 3
-  }
-
-  class HTMLWheelEvent {
-    const DOM_DELTA_PIXEL = 0
-    const DOM_DELTA_LINE = 1
-    const DOM_DELTA_PAGE = 2
-  }
-
-  namespace HTML {
-    def asList<T>(listLike dynamic) List<T> {
-      var list List<T> = []
-      for i in 0..listLike.length {
-        list.append(listLike[i])
-      }
-      return list
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onabort fn(HTMLEvent) dynamic
+    def onabort=(value fn()) {
+      dynamic.globalThis["onabort"] = value
     }
+    def onabort=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onabort"] = value
+    }
+  }
 
-    # Wrap these calls in a level of indirection to reduce generated code size
-    @neverinline {
-      def on(target dynamic, type string, listener dynamic) {
-        target.addEventListener(type, listener)
-      }
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onauxclick fn(HTMLEvent) dynamic
+    def onauxclick=(value fn()) {
+      dynamic.globalThis["onauxclick"] = value
+    }
+    def onauxclick=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onauxclick"] = value
+    }
+  }
 
-      def off(target dynamic, type string, listener dynamic) {
-        target.removeEventListener(type, listener)
-      }
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onbeforeinput fn(HTMLEvent) dynamic
+    def onbeforeinput=(value fn()) {
+      dynamic.globalThis["onbeforeinput"] = value
+    }
+    def onbeforeinput=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onbeforeinput"] = value
+    }
+  }
 
-      def preventDefault(event dynamic) {
-        event.preventDefault()
-      }
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onbeforematch fn(HTMLEvent) dynamic
+    def onbeforematch=(value fn()) {
+      dynamic.globalThis["onbeforematch"] = value
+    }
+    def onbeforematch=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onbeforematch"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onbeforetoggle fn(HTMLEvent) dynamic
+    def onbeforetoggle=(value fn()) {
+      dynamic.globalThis["onbeforetoggle"] = value
+    }
+    def onbeforetoggle=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onbeforetoggle"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onblur fn(HTMLEvent) dynamic
+    def onblur=(value fn()) {
+      dynamic.globalThis["onblur"] = value
+    }
+    def onblur=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onblur"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncancel fn(HTMLEvent) dynamic
+    def oncancel=(value fn()) {
+      dynamic.globalThis["oncancel"] = value
+    }
+    def oncancel=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncancel"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncanplay fn(HTMLEvent) dynamic
+    def oncanplay=(value fn()) {
+      dynamic.globalThis["oncanplay"] = value
+    }
+    def oncanplay=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncanplay"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncanplaythrough fn(HTMLEvent) dynamic
+    def oncanplaythrough=(value fn()) {
+      dynamic.globalThis["oncanplaythrough"] = value
+    }
+    def oncanplaythrough=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncanplaythrough"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onchange fn(HTMLEvent) dynamic
+    def onchange=(value fn()) {
+      dynamic.globalThis["onchange"] = value
+    }
+    def onchange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onchange"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onclick fn(HTMLEvent) dynamic
+    def onclick=(value fn()) {
+      dynamic.globalThis["onclick"] = value
+    }
+    def onclick=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onclick"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onclose fn(HTMLEvent) dynamic
+    def onclose=(value fn()) {
+      dynamic.globalThis["onclose"] = value
+    }
+    def onclose=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onclose"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncommand fn(HTMLEvent) dynamic
+    def oncommand=(value fn()) {
+      dynamic.globalThis["oncommand"] = value
+    }
+    def oncommand=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncommand"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncontextlost fn(HTMLEvent) dynamic
+    def oncontextlost=(value fn()) {
+      dynamic.globalThis["oncontextlost"] = value
+    }
+    def oncontextlost=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncontextlost"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncontextmenu fn(HTMLEvent) dynamic
+    def oncontextmenu=(value fn()) {
+      dynamic.globalThis["oncontextmenu"] = value
+    }
+    def oncontextmenu=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncontextmenu"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncontextrestored fn(HTMLEvent) dynamic
+    def oncontextrestored=(value fn()) {
+      dynamic.globalThis["oncontextrestored"] = value
+    }
+    def oncontextrestored=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncontextrestored"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncopy fn(HTMLEvent) dynamic
+    def oncopy=(value fn()) {
+      dynamic.globalThis["oncopy"] = value
+    }
+    def oncopy=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncopy"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncuechange fn(HTMLEvent) dynamic
+    def oncuechange=(value fn()) {
+      dynamic.globalThis["oncuechange"] = value
+    }
+    def oncuechange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncuechange"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oncut fn(HTMLEvent) dynamic
+    def oncut=(value fn()) {
+      dynamic.globalThis["oncut"] = value
+    }
+    def oncut=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oncut"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondblclick fn(HTMLEvent) dynamic
+    def ondblclick=(value fn()) {
+      dynamic.globalThis["ondblclick"] = value
+    }
+    def ondblclick=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondblclick"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondrag fn(HTMLEvent) dynamic
+    def ondrag=(value fn()) {
+      dynamic.globalThis["ondrag"] = value
+    }
+    def ondrag=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondrag"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondragend fn(HTMLEvent) dynamic
+    def ondragend=(value fn()) {
+      dynamic.globalThis["ondragend"] = value
+    }
+    def ondragend=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondragend"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondragenter fn(HTMLEvent) dynamic
+    def ondragenter=(value fn()) {
+      dynamic.globalThis["ondragenter"] = value
+    }
+    def ondragenter=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondragenter"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondragleave fn(HTMLEvent) dynamic
+    def ondragleave=(value fn()) {
+      dynamic.globalThis["ondragleave"] = value
+    }
+    def ondragleave=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondragleave"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondragover fn(HTMLEvent) dynamic
+    def ondragover=(value fn()) {
+      dynamic.globalThis["ondragover"] = value
+    }
+    def ondragover=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondragover"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondragstart fn(HTMLEvent) dynamic
+    def ondragstart=(value fn()) {
+      dynamic.globalThis["ondragstart"] = value
+    }
+    def ondragstart=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondragstart"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondrop fn(HTMLEvent) dynamic
+    def ondrop=(value fn()) {
+      dynamic.globalThis["ondrop"] = value
+    }
+    def ondrop=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondrop"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ondurationchange fn(HTMLEvent) dynamic
+    def ondurationchange=(value fn()) {
+      dynamic.globalThis["ondurationchange"] = value
+    }
+    def ondurationchange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ondurationchange"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onemptied fn(HTMLEvent) dynamic
+    def onemptied=(value fn()) {
+      dynamic.globalThis["onemptied"] = value
+    }
+    def onemptied=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onemptied"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onended fn(HTMLEvent) dynamic
+    def onended=(value fn()) {
+      dynamic.globalThis["onended"] = value
+    }
+    def onended=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onended"] = value
+    }
+  }
+
+  @import
+  var onerror fn(HTMLEventOrString, JSOptional<string>, JSOptional<int>, JSOptional<int>, JSOptional<dynamic>) dynamic
+  def onerror=(value fn()) {
+    dynamic.globalThis["onerror"] = value
+  }
+  def onerror=(value fn(HTMLEvent)) {
+    dynamic.globalThis["onerror"] = value
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onfocus fn(HTMLEvent) dynamic
+    def onfocus=(value fn()) {
+      dynamic.globalThis["onfocus"] = value
+    }
+    def onfocus=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onfocus"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onformdata fn(HTMLEvent) dynamic
+    def onformdata=(value fn()) {
+      dynamic.globalThis["onformdata"] = value
+    }
+    def onformdata=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onformdata"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oninput fn(HTMLEvent) dynamic
+    def oninput=(value fn()) {
+      dynamic.globalThis["oninput"] = value
+    }
+    def oninput=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oninput"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var oninvalid fn(HTMLEvent) dynamic
+    def oninvalid=(value fn()) {
+      dynamic.globalThis["oninvalid"] = value
+    }
+    def oninvalid=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oninvalid"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onkeydown fn(HTMLEvent) dynamic
+    def onkeydown=(value fn()) {
+      dynamic.globalThis["onkeydown"] = value
+    }
+    def onkeydown=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onkeydown"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onkeypress fn(HTMLEvent) dynamic
+    def onkeypress=(value fn()) {
+      dynamic.globalThis["onkeypress"] = value
+    }
+    def onkeypress=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onkeypress"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onkeyup fn(HTMLEvent) dynamic
+    def onkeyup=(value fn()) {
+      dynamic.globalThis["onkeyup"] = value
+    }
+    def onkeyup=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onkeyup"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onload fn(HTMLEvent) dynamic
+    def onload=(value fn()) {
+      dynamic.globalThis["onload"] = value
+    }
+    def onload=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onload"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onloadeddata fn(HTMLEvent) dynamic
+    def onloadeddata=(value fn()) {
+      dynamic.globalThis["onloadeddata"] = value
+    }
+    def onloadeddata=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onloadeddata"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onloadedmetadata fn(HTMLEvent) dynamic
+    def onloadedmetadata=(value fn()) {
+      dynamic.globalThis["onloadedmetadata"] = value
+    }
+    def onloadedmetadata=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onloadedmetadata"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onloadstart fn(HTMLEvent) dynamic
+    def onloadstart=(value fn()) {
+      dynamic.globalThis["onloadstart"] = value
+    }
+    def onloadstart=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onloadstart"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmousedown fn(HTMLEvent) dynamic
+    def onmousedown=(value fn()) {
+      dynamic.globalThis["onmousedown"] = value
+    }
+    def onmousedown=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmousedown"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmouseenter fn(HTMLEvent) dynamic
+    def onmouseenter=(value fn()) {
+      dynamic.globalThis["onmouseenter"] = value
+    }
+    def onmouseenter=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmouseenter"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmouseleave fn(HTMLEvent) dynamic
+    def onmouseleave=(value fn()) {
+      dynamic.globalThis["onmouseleave"] = value
+    }
+    def onmouseleave=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmouseleave"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmousemove fn(HTMLEvent) dynamic
+    def onmousemove=(value fn()) {
+      dynamic.globalThis["onmousemove"] = value
+    }
+    def onmousemove=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmousemove"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmouseout fn(HTMLEvent) dynamic
+    def onmouseout=(value fn()) {
+      dynamic.globalThis["onmouseout"] = value
+    }
+    def onmouseout=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmouseout"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmouseover fn(HTMLEvent) dynamic
+    def onmouseover=(value fn()) {
+      dynamic.globalThis["onmouseover"] = value
+    }
+    def onmouseover=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmouseover"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onmouseup fn(HTMLEvent) dynamic
+    def onmouseup=(value fn()) {
+      dynamic.globalThis["onmouseup"] = value
+    }
+    def onmouseup=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmouseup"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpaste fn(HTMLEvent) dynamic
+    def onpaste=(value fn()) {
+      dynamic.globalThis["onpaste"] = value
+    }
+    def onpaste=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpaste"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpause fn(HTMLEvent) dynamic
+    def onpause=(value fn()) {
+      dynamic.globalThis["onpause"] = value
+    }
+    def onpause=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpause"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onplay fn(HTMLEvent) dynamic
+    def onplay=(value fn()) {
+      dynamic.globalThis["onplay"] = value
+    }
+    def onplay=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onplay"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onplaying fn(HTMLEvent) dynamic
+    def onplaying=(value fn()) {
+      dynamic.globalThis["onplaying"] = value
+    }
+    def onplaying=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onplaying"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onprogress fn(HTMLEvent) dynamic
+    def onprogress=(value fn()) {
+      dynamic.globalThis["onprogress"] = value
+    }
+    def onprogress=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onprogress"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onratechange fn(HTMLEvent) dynamic
+    def onratechange=(value fn()) {
+      dynamic.globalThis["onratechange"] = value
+    }
+    def onratechange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onratechange"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onreset fn(HTMLEvent) dynamic
+    def onreset=(value fn()) {
+      dynamic.globalThis["onreset"] = value
+    }
+    def onreset=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onreset"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onresize fn(HTMLEvent) dynamic
+    def onresize=(value fn()) {
+      dynamic.globalThis["onresize"] = value
+    }
+    def onresize=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onresize"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onscroll fn(HTMLEvent) dynamic
+    def onscroll=(value fn()) {
+      dynamic.globalThis["onscroll"] = value
+    }
+    def onscroll=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onscroll"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onscrollend fn(HTMLEvent) dynamic
+    def onscrollend=(value fn()) {
+      dynamic.globalThis["onscrollend"] = value
+    }
+    def onscrollend=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onscrollend"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onsecuritypolicyviolation fn(HTMLEvent) dynamic
+    def onsecuritypolicyviolation=(value fn()) {
+      dynamic.globalThis["onsecuritypolicyviolation"] = value
+    }
+    def onsecuritypolicyviolation=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onsecuritypolicyviolation"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onseeked fn(HTMLEvent) dynamic
+    def onseeked=(value fn()) {
+      dynamic.globalThis["onseeked"] = value
+    }
+    def onseeked=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onseeked"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onseeking fn(HTMLEvent) dynamic
+    def onseeking=(value fn()) {
+      dynamic.globalThis["onseeking"] = value
+    }
+    def onseeking=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onseeking"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onselect fn(HTMLEvent) dynamic
+    def onselect=(value fn()) {
+      dynamic.globalThis["onselect"] = value
+    }
+    def onselect=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onselect"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onslotchange fn(HTMLEvent) dynamic
+    def onslotchange=(value fn()) {
+      dynamic.globalThis["onslotchange"] = value
+    }
+    def onslotchange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onslotchange"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onstalled fn(HTMLEvent) dynamic
+    def onstalled=(value fn()) {
+      dynamic.globalThis["onstalled"] = value
+    }
+    def onstalled=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onstalled"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onsubmit fn(HTMLEvent) dynamic
+    def onsubmit=(value fn()) {
+      dynamic.globalThis["onsubmit"] = value
+    }
+    def onsubmit=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onsubmit"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onsuspend fn(HTMLEvent) dynamic
+    def onsuspend=(value fn()) {
+      dynamic.globalThis["onsuspend"] = value
+    }
+    def onsuspend=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onsuspend"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ontimeupdate fn(HTMLEvent) dynamic
+    def ontimeupdate=(value fn()) {
+      dynamic.globalThis["ontimeupdate"] = value
+    }
+    def ontimeupdate=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ontimeupdate"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ontoggle fn(HTMLEvent) dynamic
+    def ontoggle=(value fn()) {
+      dynamic.globalThis["ontoggle"] = value
+    }
+    def ontoggle=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ontoggle"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onvolumechange fn(HTMLEvent) dynamic
+    def onvolumechange=(value fn()) {
+      dynamic.globalThis["onvolumechange"] = value
+    }
+    def onvolumechange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onvolumechange"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onwaiting fn(HTMLEvent) dynamic
+    def onwaiting=(value fn()) {
+      dynamic.globalThis["onwaiting"] = value
+    }
+    def onwaiting=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onwaiting"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onwebkitanimationend fn(HTMLEvent) dynamic
+    def onwebkitanimationend=(value fn()) {
+      dynamic.globalThis["onwebkitanimationend"] = value
+    }
+    def onwebkitanimationend=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onwebkitanimationend"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onwebkitanimationiteration fn(HTMLEvent) dynamic
+    def onwebkitanimationiteration=(value fn()) {
+      dynamic.globalThis["onwebkitanimationiteration"] = value
+    }
+    def onwebkitanimationiteration=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onwebkitanimationiteration"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onwebkitanimationstart fn(HTMLEvent) dynamic
+    def onwebkitanimationstart=(value fn()) {
+      dynamic.globalThis["onwebkitanimationstart"] = value
+    }
+    def onwebkitanimationstart=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onwebkitanimationstart"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onwebkittransitionend fn(HTMLEvent) dynamic
+    def onwebkittransitionend=(value fn()) {
+      dynamic.globalThis["onwebkittransitionend"] = value
+    }
+    def onwebkittransitionend=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onwebkittransitionend"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onwheel fn(HTMLEvent) dynamic
+    def onwheel=(value fn()) {
+      dynamic.globalThis["onwheel"] = value
+    }
+    def onwheel=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onwheel"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerover fn(HTMLEvent) dynamic
+    def onpointerover=(value fn()) {
+      dynamic.globalThis["onpointerover"] = value
+    }
+    def onpointerover=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerover"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerenter fn(HTMLEvent) dynamic
+    def onpointerenter=(value fn()) {
+      dynamic.globalThis["onpointerenter"] = value
+    }
+    def onpointerenter=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerenter"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerdown fn(HTMLEvent) dynamic
+    def onpointerdown=(value fn()) {
+      dynamic.globalThis["onpointerdown"] = value
+    }
+    def onpointerdown=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerdown"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointermove fn(HTMLEvent) dynamic
+    def onpointermove=(value fn()) {
+      dynamic.globalThis["onpointermove"] = value
+    }
+    def onpointermove=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointermove"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerrawupdate fn(HTMLEvent) dynamic
+    def onpointerrawupdate=(value fn()) {
+      dynamic.globalThis["onpointerrawupdate"] = value
+    }
+    def onpointerrawupdate=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerrawupdate"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerup fn(HTMLEvent) dynamic
+    def onpointerup=(value fn()) {
+      dynamic.globalThis["onpointerup"] = value
+    }
+    def onpointerup=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerup"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointercancel fn(HTMLEvent) dynamic
+    def onpointercancel=(value fn()) {
+      dynamic.globalThis["onpointercancel"] = value
+    }
+    def onpointercancel=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointercancel"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerout fn(HTMLEvent) dynamic
+    def onpointerout=(value fn()) {
+      dynamic.globalThis["onpointerout"] = value
+    }
+    def onpointerout=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerout"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpointerleave fn(HTMLEvent) dynamic
+    def onpointerleave=(value fn()) {
+      dynamic.globalThis["onpointerleave"] = value
+    }
+    def onpointerleave=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpointerleave"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ongotpointercapture fn(HTMLEvent) dynamic
+    def ongotpointercapture=(value fn()) {
+      dynamic.globalThis["ongotpointercapture"] = value
+    }
+    def ongotpointercapture=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ongotpointercapture"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onlostpointercapture fn(HTMLEvent) dynamic
+    def onlostpointercapture=(value fn()) {
+      dynamic.globalThis["onlostpointercapture"] = value
+    }
+    def onlostpointercapture=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onlostpointercapture"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ontouchstart fn(HTMLEvent) dynamic
+    def ontouchstart=(value fn()) {
+      dynamic.globalThis["ontouchstart"] = value
+    }
+    def ontouchstart=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ontouchstart"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ontouchend fn(HTMLEvent) dynamic
+    def ontouchend=(value fn()) {
+      dynamic.globalThis["ontouchend"] = value
+    }
+    def ontouchend=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ontouchend"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ontouchmove fn(HTMLEvent) dynamic
+    def ontouchmove=(value fn()) {
+      dynamic.globalThis["ontouchmove"] = value
+    }
+    def ontouchmove=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ontouchmove"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var ontouchcancel fn(HTMLEvent) dynamic
+    def ontouchcancel=(value fn()) {
+      dynamic.globalThis["ontouchcancel"] = value
+    }
+    def ontouchcancel=(value fn(HTMLEvent)) {
+      dynamic.globalThis["ontouchcancel"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onafterprint fn(HTMLEvent) dynamic
+    def onafterprint=(value fn()) {
+      dynamic.globalThis["onafterprint"] = value
+    }
+    def onafterprint=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onafterprint"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onbeforeprint fn(HTMLEvent) dynamic
+    def onbeforeprint=(value fn()) {
+      dynamic.globalThis["onbeforeprint"] = value
+    }
+    def onbeforeprint=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onbeforeprint"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onbeforeunload fn(HTMLEvent) string
+    def onbeforeunload=(value fn()) {
+      dynamic.globalThis["onbeforeunload"] = value
+    }
+    def onbeforeunload=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onbeforeunload"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onhashchange fn(HTMLEvent) dynamic
+    def onhashchange=(value fn()) {
+      dynamic.globalThis["onhashchange"] = value
+    }
+    def onhashchange=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onhashchange"] = value
+    }
+  }
+
+  @import
+  var onlanguagechange fn(HTMLEvent) dynamic
+  def onlanguagechange=(value fn()) {
+    dynamic.globalThis["onlanguagechange"] = value
+  }
+  def onlanguagechange=(value fn(HTMLEvent)) {
+    dynamic.globalThis["onlanguagechange"] = value
+  }
+
+  if WEB_CONTEXT ==.WINDOW || WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    var onmessage fn(HTMLEvent) dynamic
+    def onmessage=(value fn()) {
+      dynamic.globalThis["onmessage"] = value
+    }
+    def onmessage=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmessage"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW || WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    var onmessageerror fn(HTMLEvent) dynamic
+    def onmessageerror=(value fn()) {
+      dynamic.globalThis["onmessageerror"] = value
+    }
+    def onmessageerror=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onmessageerror"] = value
+    }
+  }
+
+  @import
+  var onoffline fn(HTMLEvent) dynamic
+  def onoffline=(value fn()) {
+    dynamic.globalThis["onoffline"] = value
+  }
+  def onoffline=(value fn(HTMLEvent)) {
+    dynamic.globalThis["onoffline"] = value
+  }
+
+  @import
+  var ononline fn(HTMLEvent) dynamic
+  def ononline=(value fn()) {
+    dynamic.globalThis["ononline"] = value
+  }
+  def ononline=(value fn(HTMLEvent)) {
+    dynamic.globalThis["ononline"] = value
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpagehide fn(HTMLEvent) dynamic
+    def onpagehide=(value fn()) {
+      dynamic.globalThis["onpagehide"] = value
+    }
+    def onpagehide=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpagehide"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpagereveal fn(HTMLEvent) dynamic
+    def onpagereveal=(value fn()) {
+      dynamic.globalThis["onpagereveal"] = value
+    }
+    def onpagereveal=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpagereveal"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpageshow fn(HTMLEvent) dynamic
+    def onpageshow=(value fn()) {
+      dynamic.globalThis["onpageshow"] = value
+    }
+    def onpageshow=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpageshow"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpageswap fn(HTMLEvent) dynamic
+    def onpageswap=(value fn()) {
+      dynamic.globalThis["onpageswap"] = value
+    }
+    def onpageswap=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpageswap"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onpopstate fn(HTMLEvent) dynamic
+    def onpopstate=(value fn()) {
+      dynamic.globalThis["onpopstate"] = value
+    }
+    def onpopstate=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onpopstate"] = value
+    }
+  }
+
+  @import
+  var onrejectionhandled fn(HTMLEvent) dynamic
+  def onrejectionhandled=(value fn()) {
+    dynamic.globalThis["onrejectionhandled"] = value
+  }
+  def onrejectionhandled=(value fn(HTMLEvent)) {
+    dynamic.globalThis["onrejectionhandled"] = value
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onstorage fn(HTMLEvent) dynamic
+    def onstorage=(value fn()) {
+      dynamic.globalThis["onstorage"] = value
+    }
+    def onstorage=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onstorage"] = value
+    }
+  }
+
+  @import
+  var onunhandledrejection fn(HTMLEvent) dynamic
+  def onunhandledrejection=(value fn()) {
+    dynamic.globalThis["onunhandledrejection"] = value
+  }
+  def onunhandledrejection=(value fn(HTMLEvent)) {
+    dynamic.globalThis["onunhandledrejection"] = value
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    var onunload fn(HTMLEvent) dynamic
+    def onunload=(value fn()) {
+      dynamic.globalThis["onunload"] = value
+    }
+    def onunload=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onunload"] = value
+    }
+  }
+
+  @import
+  def fetch(input Request) JSPromise<Response>
+
+  @import
+  def fetch(input string) JSPromise<Response>
+
+  @import
+  def fetch(input Request, init RequestInit) JSPromise<Response>
+
+  @import
+  def fetch(input string, init RequestInit) JSPromise<Response>
+
+  @import
+  def fetch(input RequestInfo, init JSOptional<RequestInit>) JSPromise<Response>
+
+  @import
+  const performance HTMLPerformance
+  def performance=(value dynamic) {
+    dynamic.globalThis["performance"] = value
+  }
+
+  @import
+  const origin string
+  def origin=(value dynamic) {
+    dynamic.globalThis["origin"] = value
+  }
+
+  @import
+  const isSecureContext bool
+
+  @import
+  const crossOriginIsolated bool
+
+  @import
+  def reportError(e dynamic)
+
+  @import
+  def btoa(data string) string
+
+  @import
+  def atob(data string) string
+
+  @import
+  def setTimeout(handler string) int
+
+  @import
+  def setTimeout(handler JSFunction) int
+
+  @import
+  def setTimeout(handler fn()) int
+
+  @import
+  def setTimeout(handler TrustedScript) int
+
+  @import
+  def setTimeout(handler string, timeout int) int
+
+  @import
+  def setTimeout(handler JSFunction, timeout int) int
+
+  @import
+  def setTimeout(handler fn(), timeout int) int
+
+  @import
+  def setTimeout(handler TrustedScript, timeout int) int
+
+  @import
+  def setTimeout(handler string, timeout int, arguments dynamic) int
+  def setTimeout(handler string, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setTimeout.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def setTimeout(handler JSFunction, timeout int, arguments dynamic) int
+  def setTimeout(handler JSFunction, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setTimeout.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def setTimeout(handler fn(), timeout int, arguments dynamic) int
+  def setTimeout(handler fn(), timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setTimeout.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def setTimeout(handler TrustedScript, timeout int, arguments dynamic) int
+  def setTimeout(handler TrustedScript, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setTimeout.apply(dynamic.globalThis, args)
+  }
+  def setTimeout(handler TimerHandler, timeout JSOptional<int>, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setTimeout.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def clearTimeout
+
+  @import
+  def clearTimeout(id int)
+
+  @import
+  def clearTimeout(id JSOptional<int>)
+
+  @import
+  def setInterval(handler string) int
+
+  @import
+  def setInterval(handler JSFunction) int
+
+  @import
+  def setInterval(handler fn()) int
+
+  @import
+  def setInterval(handler TrustedScript) int
+
+  @import
+  def setInterval(handler string, timeout int) int
+
+  @import
+  def setInterval(handler JSFunction, timeout int) int
+
+  @import
+  def setInterval(handler fn(), timeout int) int
+
+  @import
+  def setInterval(handler TrustedScript, timeout int) int
+
+  @import
+  def setInterval(handler string, timeout int, arguments dynamic) int
+  def setInterval(handler string, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setInterval.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def setInterval(handler JSFunction, timeout int, arguments dynamic) int
+  def setInterval(handler JSFunction, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setInterval.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def setInterval(handler fn(), timeout int, arguments dynamic) int
+  def setInterval(handler fn(), timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setInterval.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def setInterval(handler TrustedScript, timeout int, arguments dynamic) int
+  def setInterval(handler TrustedScript, timeout int, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setInterval.apply(dynamic.globalThis, args)
+  }
+  def setInterval(handler TimerHandler, timeout JSOptional<int>, arguments List<dynamic>) int {
+    var args List<dynamic> = [handler, timeout]
+    for argument in arguments {
+      args.append(argument)
+    }
+    return dynamic.globalThis.setInterval.apply(dynamic.globalThis, args)
+  }
+
+  @import
+  def clearInterval
+
+  @import
+  def clearInterval(id int)
+
+  @import
+  def clearInterval(id JSOptional<int>)
+
+  @import
+  def queueMicrotask(callback fn())
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def createImageBitmap(image HTMLImageElement) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image SVGImageElement) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLVideoElement) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLCanvasElement) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLImageElement, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image SVGImageElement, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLVideoElement, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLCanvasElement, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmapSource, options JSOptional<ImageBitmapOptions>) JSPromise<ImageBitmap>
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    def createImageBitmap(image HTMLImageElement, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image SVGImageElement, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLVideoElement, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLCanvasElement, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLImageElement, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image SVGImageElement, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLVideoElement, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image HTMLCanvasElement, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmapSource, sx int, sy int, sw int, sh int, options JSOptional<ImageBitmapOptions>) JSPromise<ImageBitmap>
+  }
+
+  @import
+  def structuredClone(value dynamic) dynamic
+
+  @import
+  def structuredClone(value dynamic, options StructuredSerializeOptions) dynamic
+
+  @import
+  def structuredClone(value dynamic, options JSOptional<StructuredSerializeOptions>) dynamic
+
+  @import
+  const caches CacheStorage
+
+  @import
+  const trustedTypes TrustedTypePolicyFactory
+
+  if WEB_CONTEXT ==.WINDOW || WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def requestAnimationFrame(callback fn(double)) int
+
+    @import
+    def requestAnimationFrame(callback fn()) int
+  }
+
+  if WEB_CONTEXT ==.WINDOW || WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def cancelAnimationFrame(handle int)
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const sessionStorage Storage
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    const localStorage Storage
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def addEventListener(type string, callback EventListener)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLEvent))
+
+    @import
+    def addEventListener(type string, callback fn())
+
+    @import
+    def addEventListener(type string, callback EventListener, options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback EventListener, options bool)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLEvent), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(HTMLEvent), options bool)
+
+    @import
+    def addEventListener(type string, callback fn(), options AddEventListenerOptions)
+
+    @import
+    def addEventListener(type string, callback fn(), options bool)
+
+    @import
+    def addEventListener(type string, callback EventListener, options JSOptional<AddEventListenerOptionsOrBool>)
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def removeEventListener(type string, callback EventListener)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLEvent))
+
+    @import
+    def removeEventListener(type string, callback fn())
+
+    @import
+    def removeEventListener(type string, callback EventListener, options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback EventListener, options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLEvent), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(HTMLEvent), options bool)
+
+    @import
+    def removeEventListener(type string, callback fn(), options EventListenerOptions)
+
+    @import
+    def removeEventListener(type string, callback fn(), options bool)
+
+    @import
+    def removeEventListener(type string, callback EventListener, options JSOptional<EventListenerOptionsOrBool>)
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    @rename("self")
+    const selfValue WorkerGlobalScope
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    const location WorkerLocation
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    const navigator WorkerNavigator
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def importScripts
+
+    @import
+    def importScripts(urls TrustedScriptURL)
+
+    @import
+    def importScripts(urls string)
+    def importScripts(urls List<TrustedScriptURLOrString>) {
+      dynamic.globalThis.importScripts.apply(dynamic.globalThis, urls)
+    }
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def createImageBitmap(image ImageBitmap) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmapSource, options JSOptional<ImageBitmapOptions>) JSPromise<ImageBitmap>
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def createImageBitmap(image ImageBitmap, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image VideoFrame, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmapSource, sx int, sy int, sw int, sh int, options JSOptional<ImageBitmapOptions>) JSPromise<ImageBitmap>
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER {
+    @import
+    const name string
+    def name=(value dynamic) {
+      dynamic.globalThis["name"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def postMessage(message dynamic, transfer List<dynamic>)
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    def postMessage(message dynamic)
+
+    @import
+    def postMessage(message dynamic, options StructuredSerializeOptions)
+
+    @import
+    def postMessage(message dynamic, options JSOptional<StructuredSerializeOptions>)
+  }
+
+  if WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def createImageBitmap(image ImageBitmap) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmapSource, options JSOptional<ImageBitmapOptions>) JSPromise<ImageBitmap>
+  }
+
+  if WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def createImageBitmap(image ImageBitmap, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, sx int, sy int, sw int, sh int) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmap, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image OffscreenCanvas, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image Blob, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageData, sx int, sy int, sw int, sh int, options ImageBitmapOptions) JSPromise<ImageBitmap>
+
+    @import
+    def createImageBitmap(image ImageBitmapSource, sx int, sy int, sw int, sh int, options JSOptional<ImageBitmapOptions>) JSPromise<ImageBitmap>
+  }
+
+  if WEB_CONTEXT ==.SHARED_WORKER {
+    @import
+    var onconnect fn(HTMLEvent) dynamic
+    def onconnect=(value fn()) {
+      dynamic.globalThis["onconnect"] = value
+    }
+    def onconnect=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onconnect"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    const clients Clients
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    const registration ServiceWorkerRegistration
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    const serviceWorker ServiceWorker
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    def skipWaiting JSPromise<JSUndefined>
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    var oninstall fn(HTMLEvent) dynamic
+    def oninstall=(value fn()) {
+      dynamic.globalThis["oninstall"] = value
+    }
+    def oninstall=(value fn(HTMLEvent)) {
+      dynamic.globalThis["oninstall"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    var onactivate fn(HTMLEvent) dynamic
+    def onactivate=(value fn()) {
+      dynamic.globalThis["onactivate"] = value
+    }
+    def onactivate=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onactivate"] = value
+    }
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    var onfetch fn(HTMLEvent) dynamic
+    def onfetch=(value fn()) {
+      dynamic.globalThis["onfetch"] = value
+    }
+    def onfetch=(value fn(HTMLEvent)) {
+      dynamic.globalThis["onfetch"] = value
     }
   }
 }

@@ -1,0 +1,7 @@
+dictionary BaseOptions {
+  required DOMString name;
+};
+dictionary Options : BaseOptions {
+  boolean enabled = true;
+  DOMString url = "https://example.test/a;b//c";
+};

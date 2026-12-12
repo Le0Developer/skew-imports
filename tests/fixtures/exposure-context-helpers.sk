@@ -1,0 +1,22 @@
+# Generated from element metadata and WebIDL exposure sets; do not edit.
+if TARGET ==.JAVASCRIPT {
+
+  if WEB_CONTEXT ==.WINDOW {
+    class HTMLDocument {
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    class HTMLCanvasElement {
+      def getContext2D CanvasRenderingContext2D {
+        return (self as dynamic).getContext("2d")
+      }
+    }
+  }
+
+  class OffscreenCanvas {
+    def getContext2D OffscreenCanvasRenderingContext2D {
+      return (self as dynamic).getContext("2d")
+    }
+  }
+}

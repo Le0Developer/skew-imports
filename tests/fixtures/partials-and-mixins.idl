@@ -1,0 +1,16 @@
+partial interface mixin Extra {
+  attribute DOMString second;
+};
+interface Base {
+  readonly attribute double x;
+};
+interface Widget : Base {
+  attribute double x;
+};
+Widget includes Extra;
+interface mixin Extra {
+  attribute boolean enabled;
+};
+partial interface Widget {
+  undefined reset();
+};

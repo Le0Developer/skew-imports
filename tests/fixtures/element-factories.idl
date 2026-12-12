@@ -1,0 +1,5 @@
+interface HTMLElement {};
+interface HTMLScriptElement : HTMLElement {};
+interface HTMLHeadingElement : HTMLElement {};
+interface HTMLUnknownElement : HTMLElement {};
+dictionary ElementCreationOptions {};

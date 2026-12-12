@@ -1,0 +1,4 @@
+interface Window {
+  long setTimeout(DOMString handler, long timeout, any... arguments);
+  undefined notify(DOMString... messages);
+};

@@ -1,0 +1,6 @@
+interface Widget {
+  getter DOMString item(unsigned long index);
+  setter undefined (unsigned long index, DOMString value);
+  deleter undefined (DOMString name);
+  iterable<DOMString>;
+};

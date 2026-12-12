@@ -1,0 +1,14 @@
+{
+  "generator": "exposed",
+  "output": "elements",
+  "overrides": {
+    "contexts": {
+      "HTMLCanvasElement": [
+        { "name": "getContext2D", "id": "2d", "type": "CanvasRenderingContext2D" }
+      ],
+      "OffscreenCanvas": [
+        { "name": "getContext2D", "id": "2d", "type": "OffscreenCanvasRenderingContext2D" }
+      ]
+    }
+  }
+}

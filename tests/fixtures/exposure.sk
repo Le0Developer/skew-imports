@@ -1,0 +1,56 @@
+# Generated from WebIDL exposure sets by tools/generate.mjs; do not edit.
+enum WebContext {
+  WINDOW
+  DEDICATED_WORKER
+  SHARED_WORKER
+  SERVICE_WORKER
+}
+
+const WEB_CONTEXT WebContext = .WINDOW
+
+if TARGET ==.JAVASCRIPT {
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    class Channel {
+      var name string
+      def show
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    @rename("Document")
+    class HTMLDocument {
+    }
+  }
+
+  @import
+  class Universal {
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    class Channel {
+      var name string
+    }
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER {
+    @import
+    class DedicatedOnly {
+    }
+  }
+
+  if WEB_CONTEXT ==.SHARED_WORKER {
+    @import
+    class SharedOnly {
+    }
+  }
+
+  if WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    class ServiceOnly {
+    }
+  }
+}

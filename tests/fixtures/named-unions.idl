@@ -1,0 +1,5 @@
+interface Widget {
+  undefined save(sequence<Payload> values);
+};
+typedef Payload Alias;
+typedef (DOMString or long) Payload;

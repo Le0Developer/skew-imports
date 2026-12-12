@@ -1,0 +1,5 @@
+dictionary Options {};
+interface Stream {
+  async iterable<long>(optional Options options = {});
+  static Stream from(async_sequence<any> values);
+};

@@ -1,0 +1,13 @@
+{
+  "generator": "contexts",
+  "contexts": {
+    "HTMLCanvasElement": [
+      {
+        "name": "getContext2D",
+        "id": "2d",
+        "type": "CanvasRenderingContext2D",
+        "options": "CanvasRenderingContext2DSettings"
+      }
+    ]
+  }
+}

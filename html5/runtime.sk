@@ -1,24 +1,166 @@
-if TARGET == .JAVASCRIPT {
-  @import {
-    var console JSConsole
+# JavaScript representations used by generated WebIDL bindings.
+if TARGET ==.JAVASCRIPT {
+  @import
+  class JSUndefined {
+  }
+  namespace JSUndefined {
+    def value JSUndefined {
+      return dynamic.globalThis.undefined
+    }
+  }
+  @import
+  @rename("BigInt")
+  class JSBigInt {
+    def toString string
+    def toString(radix int) string
+  }
+  namespace JSBigInt {
+    def new(value string) JSBigInt {
+      return dynamic.globalThis.BigInt(value)
+    }
+    def new(value int) JSBigInt {
+      return dynamic.globalThis.BigInt(value)
+    }
+  }
+  @import
+  class JSSymbol {
+  }
+  @import
+  @rename("Function")
+  class JSFunction {
+    def call(receiver dynamic) dynamic
+    def apply(receiver dynamic, arguments List<dynamic>) dynamic
+  }
+  @import
+  @rename("Promise")
+  class JSPromise<T> {
+    def then(callback fn(T)) JSPromise<JSUndefined>
 
-    class Error {
-      def new(message string)
+    @rename("then")
+    def thenValue<U>(callback fn(T) U) JSPromise<U>
+
+    @rename("then")
+    def thenPromise<U>(callback fn(T) JSPromise<U>) JSPromise<U>
+
+    @rename("catch")
+    def catchError(callback fn(dynamic)) JSPromise < JSOptional < T >>
+
+    @rename("catch")
+    def recover(callback fn(dynamic) T) JSPromise<T>
+
+    @rename("finally")
+    def finallyDo(callback fn()) JSPromise<T>
+  }
+
+  @import
+  class JSNullable<T> {
+    def hasValue bool {
+      return (self as dynamic) != null
+    }
+    def value T {
+      assert(hasValue)
+      return self as dynamic
+    }
+  }
+  namespace JSNullable {
+    def new(value T) JSNullable<T> {
+      return value as dynamic
+    }
+  }
+  @import
+  class JSRecord<T> {
+    def[](name string) JSOptional<T>
+    def []=(name string, value T)
+  }
+  namespace JSRecord {
+    def new JSRecord<T> {
+      return dynamic.Object.create(null)
+    }
+  }
+  @import
+  class JSOptional<T> {
+    def hasValue bool {
+      return dynamic.typeof(self) != "undefined"
+    }
+    def value T {
+      assert(hasValue)
+      return self as dynamic
+    }
+  }
+  namespace JSOptional {
+    def new(value T) JSOptional<T> {
+      return value as dynamic
+    }
+    def none JSOptional<T> {
+      return dynamic.globalThis.undefined
+    }
+  }
+  @import
+  class JSKeyValue<K, V> {
+    def key K {
+      return (self as dynamic)[0]
+    }
+    def value V {
+      return (self as dynamic)[1]
+    }
+  }
+  @import
+  class JSIteratorResult<T> {
+    const done bool
+    def value T {
+      assert(!done)
+      return (self as dynamic).value
+    }
+  }
+  @import
+  class JSIterator<T> {
+    def next JSIteratorResult<T>
+  }
+  @import
+  class JSAsyncIterator<T> {
+    def next JSPromise < JSIteratorResult < T >>
+  }
+  @import
+  class JSAsyncIterable<T> {
+    def iterator JSAsyncIterator<T> {
+      var source dynamic = self
+      var iterator dynamic = source[dynamic.Symbol.asyncIterator] ? source[dynamic.Symbol.asyncIterator]() : source[dynamic.Symbol.iterator]()
+      var result dynamic = dynamic.Object.create(null)
+      result.next = => dynamic.Promise.resolve(iterator.next())
+      return result
+    }
+  }
+  namespace JSAsyncIterable {
+    def fromList(values List<T>) JSAsyncIterable<T> {
+      return values as dynamic
+    }
+  }
+
+  namespace HTML {
+    def instanceOf(value dynamic, name string) bool {
+      var constructor dynamic = dynamic.globalThis[name]
+      return dynamic.typeof(constructor) == "function" && value is constructor
     }
 
-    type Timeout = int
-    def setTimeout(callback fn(), milliseconds int) Timeout
-    def clearTimeout(timeout Timeout)
-
-    type Interval = int
-    def setInterval(callback fn(), milliseconds int) Interval
-    def clearInterval(interval Interval)
-
-    class JSConsole {
-      def log(text string)
-      def info(text string)
-      def warn(text string)
-      def error(text string)
+    def arrayMatches(value dynamic, predicate fn(dynamic) bool) bool {
+      if !dynamic.Array.isArray(value) {
+        return false
+      }
+      for i in 0..(value.length as int) {
+        if !predicate(value[i]) {
+          return false
+        }
+      }
+      return true
     }
+
+    def asList<T>(listLike dynamic) List<T> {
+      var list List<T> = []
+      for i in 0..listLike.length {
+        list.append(listLike[i])
+      }
+      return list
+    }
+
   }
 }

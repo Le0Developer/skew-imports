@@ -1,0 +1,5 @@
+[Exposed=Window] interface Document {};
+[Exposed=Window] interface HTMLCanvasElement {};
+[Exposed=Window] interface CanvasRenderingContext2D {};
+[Exposed=(Window,Worker)] interface OffscreenCanvas {};
+[Exposed=(Window,Worker)] interface OffscreenCanvasRenderingContext2D {};

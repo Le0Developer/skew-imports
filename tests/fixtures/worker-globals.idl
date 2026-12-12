@@ -1,0 +1,23 @@
+[Exposed=Window] interface Document {};
+[Exposed=Window] interface Window {
+  readonly attribute Window window;
+  readonly attribute Document document;
+};
+[Exposed=Worker] interface WorkerGlobalScope {
+  readonly attribute WorkerGlobalScope self;
+  undefined importScripts(DOMString... urls);
+};
+[Exposed=DedicatedWorker] interface DedicatedWorkerGlobalScope : WorkerGlobalScope {
+  undefined postMessage(any message);
+};
+[Exposed=SharedWorker] interface SharedWorkerGlobalScope : WorkerGlobalScope {
+  attribute DOMString name;
+};
+[Exposed=ServiceWorker] interface ServiceWorkerGlobalScope : WorkerGlobalScope {
+  undefined skipWaiting();
+};
+interface mixin Timers {
+  long setTimeout(DOMString handler, long timeout);
+};
+Window includes Timers;
+WorkerGlobalScope includes Timers;

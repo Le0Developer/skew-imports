@@ -1,0 +1,29 @@
+# Generated from @webref/elements by tools/generate.mjs; do not edit.
+if TARGET ==.JAVASCRIPT {
+  class HTMLDocument {
+    def createH1Element HTMLHeadingElement {
+      return createElement("h1") as HTMLHeadingElement
+    }
+    def createH1Element(options ElementCreationOptions) HTMLHeadingElement {
+      return createElement("h1", options) as HTMLHeadingElement
+    }
+    def createH2Element HTMLHeadingElement {
+      return createElement("h2") as HTMLHeadingElement
+    }
+    def createH2Element(options ElementCreationOptions) HTMLHeadingElement {
+      return createElement("h2", options) as HTMLHeadingElement
+    }
+    def createOldElement HTMLUnknownElement {
+      return createElement("old") as HTMLUnknownElement
+    }
+    def createOldElement(options ElementCreationOptions) HTMLUnknownElement {
+      return createElement("old", options) as HTMLUnknownElement
+    }
+    def createScriptElement HTMLScriptElement {
+      return createElement("script") as HTMLScriptElement
+    }
+    def createScriptElement(options ElementCreationOptions) HTMLScriptElement {
+      return createElement("script", options) as HTMLScriptElement
+    }
+  }
+}

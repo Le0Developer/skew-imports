@@ -1,0 +1,10 @@
+[Exposed=*] interface Universal {};
+[Exposed=Window] interface Document {};
+[Exposed=(Window,Worker)] interface Channel {
+  attribute DOMString name;
+  [Exposed=Window] undefined show();
+};
+[Exposed=DedicatedWorker] interface DedicatedOnly {};
+[Exposed=SharedWorker] interface SharedOnly {};
+[Exposed=ServiceWorker] interface ServiceOnly {};
+[Exposed=AudioWorklet] interface WorkletOnly {};

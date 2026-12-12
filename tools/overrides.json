@@ -1,0 +1,256 @@
+{
+  "roots": [
+    "html",
+    "dom",
+    "uievents",
+    "touch-events",
+    "FileAPI",
+    "url",
+    "hr-time",
+    "performance-timeline",
+    "geometry",
+    "cssom",
+    "xhr",
+    "cssom-view",
+    "css-properties",
+    "pointerevents",
+    "webidl",
+    "webgl1",
+    "webgl2",
+    "websockets",
+    "console"
+  ],
+  "names": {
+    "Document": "HTMLDocument",
+    "Window": "HTMLWindow",
+    "Event": "HTMLEvent",
+    "MouseEvent": "HTMLMouseEvent",
+    "KeyboardEvent": "HTMLKeyboardEvent",
+    "WheelEvent": "HTMLWheelEvent",
+    "Touch": "HTMLTouch",
+    "TouchEvent": "HTMLTouchEvent",
+    "DataTransfer": "HTMLDataTransfer",
+    "Performance": "HTMLPerformance",
+    "File": "HTMLFile",
+    "CloseEvent": "WebSocketCloseEvent",
+    "console": "JSConsole"
+  },
+  "members": {},
+  "factories": {},
+  "reserved": [
+    "as",
+    "break",
+    "case",
+    "catch",
+    "const",
+    "continue",
+    "default",
+    "dynamic",
+    "else",
+    "false",
+    "finally",
+    "for",
+    "if",
+    "in",
+    "is",
+    "null",
+    "return",
+    "self",
+    "super",
+    "switch",
+    "throw",
+    "true",
+    "try",
+    "var",
+    "while"
+  ],
+  "callbackInputs": {
+    "EventListener": [
+      "fn(HTMLKeyboardEvent)",
+      "fn(HTMLMouseEvent)",
+      "fn(HTMLTouchEvent)",
+      "fn(HTMLWheelEvent)"
+    ],
+    "FrameRequestCallback": [
+      "fn()"
+    ]
+  },
+  "namespaceObjects": [
+    "console"
+  ],
+  "factoryAliases": {
+    "createElementImage": "img",
+    "createElementCanvas": "canvas"
+  },
+  "contexts": {
+    "HTMLCanvasElement": [
+      {
+        "name": "getContext2D",
+        "id": "2d",
+        "type": "CanvasRenderingContext2D",
+        "options": "CanvasRenderingContext2DSettings"
+      },
+      {
+        "name": "getContextBitmapRenderer",
+        "id": "bitmaprenderer",
+        "type": "ImageBitmapRenderingContext",
+        "options": "ImageBitmapRenderingContextSettings"
+      },
+      {
+        "name": "getContextWebGL",
+        "id": "webgl",
+        "type": "WebGLRenderingContext",
+        "options": "WebGLContextAttributes"
+      },
+      {
+        "name": "getContextWebGL2",
+        "id": "webgl2",
+        "type": "WebGL2RenderingContext",
+        "options": "WebGLContextAttributes"
+      },
+      {
+        "name": "getContextWebGPU",
+        "id": "webgpu",
+        "type": "GPUCanvasContext"
+      }
+    ],
+    "OffscreenCanvas": [
+      {
+        "name": "getContext2D",
+        "id": "2d",
+        "type": "OffscreenCanvasRenderingContext2D",
+        "options": "CanvasRenderingContext2DSettings"
+      },
+      {
+        "name": "getContextBitmapRenderer",
+        "id": "bitmaprenderer",
+        "type": "ImageBitmapRenderingContext",
+        "options": "ImageBitmapRenderingContextSettings"
+      },
+      {
+        "name": "getContextWebGL",
+        "id": "webgl",
+        "type": "WebGLRenderingContext",
+        "options": "WebGLContextAttributes"
+      },
+      {
+        "name": "getContextWebGL2",
+        "id": "webgl2",
+        "type": "WebGL2RenderingContext",
+        "options": "WebGLContextAttributes"
+      },
+      {
+        "name": "getContextWebGPU",
+        "id": "webgpu",
+        "type": "GPUCanvasContext"
+      }
+    ]
+  },
+  "dynamicViews": {
+    "MessageEvent.data": [
+      "string",
+      "Blob",
+      "ArrayBuffer"
+    ],
+    "WebGLRenderingContextBase.getParameter": [
+      "int",
+      "double",
+      "bool",
+      "string",
+      "List<int>",
+      "List<double>",
+      "Float32Array",
+      "Int32Array",
+      "Uint32Array",
+      "WebGLBuffer",
+      "WebGLProgram",
+      "WebGLFramebuffer",
+      "WebGLRenderbuffer",
+      "WebGLTexture",
+      "WebGLVertexArrayObject",
+      "WebGLTransformFeedback",
+      "WebGLSampler"
+    ],
+    "WebGLRenderingContextBase.getProgramParameter": [
+      "bool",
+      "int"
+    ],
+    "WebGLRenderingContextBase.getShaderParameter": [
+      "bool",
+      "int"
+    ],
+    "WebGLRenderingContextBase.getBufferParameter": [
+      "int",
+      "double"
+    ],
+    "WebGLRenderingContextBase.getRenderbufferParameter": [
+      "int"
+    ],
+    "WebGLRenderingContextBase.getFramebufferAttachmentParameter": [
+      "int",
+      "WebGLTexture",
+      "WebGLRenderbuffer"
+    ],
+    "WebGLRenderingContextBase.getVertexAttrib": [
+      "int",
+      "bool",
+      "Float32Array",
+      "WebGLBuffer"
+    ],
+    "WebGLRenderingContextBase.getUniform": [
+      "int",
+      "double",
+      "bool",
+      "Int32Array",
+      "Uint32Array",
+      "Float32Array"
+    ],
+    "WebGLRenderingContextBase.getTexParameter": [
+      "int",
+      "double"
+    ],
+    "WebGL2RenderingContextBase.getQueryParameter": [
+      "bool",
+      "int",
+      "double"
+    ],
+    "WebGL2RenderingContextBase.getSamplerParameter": [
+      "int",
+      "double"
+    ],
+    "WebGL2RenderingContextBase.getSyncParameter": [
+      "int"
+    ],
+    "WebGL2RenderingContextBase.getInternalformatParameter": [
+      "Int32Array"
+    ],
+    "WebGL2RenderingContextBase.getActiveUniformBlockParameter": [
+      "bool",
+      "int",
+      "Uint32Array"
+    ]
+  },
+  "classAliases": {
+    "WebSocketMessageEvent": "MessageEvent"
+  },
+  "eventHandlers": {
+    "WebSocket.onmessage": [
+      "fn(MessageEvent)",
+      "fn(WebSocketMessageEvent)"
+    ],
+    "WebSocket.onclose": [
+      "fn(WebSocketCloseEvent)"
+    ]
+  },
+  "compatibilityProperties": {
+    "CSSStyleDeclaration": {
+      "glyphOrientationHorizontal": "string",
+      "kerning": "string",
+      "msTransform": "string",
+      "msTransformOrigin": "string"
+    }
+  },
+  "staticNames": {
+    "Response.json": "fromJSON"
+  }
+}

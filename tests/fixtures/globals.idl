@@ -1,0 +1,6 @@
+interface Document {};
+interface Window {
+  readonly attribute Window window;
+  readonly attribute Document document;
+  long setTimeout(DOMString handler, long timeout, any... arguments);
+};

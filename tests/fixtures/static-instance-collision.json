@@ -1,0 +1,5 @@
+{
+  "overrides": {
+    "staticNames": { "Response.json": "fromJSON" }
+  }
+}

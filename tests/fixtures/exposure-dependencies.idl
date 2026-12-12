@@ -1,0 +1,18 @@
+[Exposed=Window] interface Document {};
+[Exposed=*] interface Port {};
+typedef (Document or Port) Source;
+dictionary Options {
+  Document document;
+  boolean enabled;
+};
+interface mixin Extras {
+  undefined ping();
+};
+[Exposed=Window] partial interface mixin Extras {
+  undefined show();
+};
+[Exposed=(Window,Worker)] interface Channel {
+  attribute Source source;
+  undefined open(Options options);
+};
+Channel includes Extras;

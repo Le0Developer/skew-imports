@@ -1,0 +1,18 @@
+{
+  "name": "skew-imports",
+  "private": true,
+  "scripts": {
+    "generate": "node tools/generate.mjs",
+    "check:generated": "node tools/generate.mjs --check",
+    "test": "node --test tests/generator.test.mjs"
+  },
+  "devDependencies": {
+    "@webref/elements": "2.9.2",
+    "@webref/idl": "3.88.2",
+    "webidl2": "24.5.0",
+    "@webref/css": "8.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,4 @@
+callback Handler = undefined (DOMString name, optional long index);
+interface Widget {
+  attribute Handler handler;
+};

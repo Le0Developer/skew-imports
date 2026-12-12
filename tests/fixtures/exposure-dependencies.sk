@@ -1,0 +1,127 @@
+# Generated from WebIDL exposure sets by tools/generate.mjs; do not edit.
+enum WebContext {
+  WINDOW
+  DEDICATED_WORKER
+  SHARED_WORKER
+  SERVICE_WORKER
+}
+
+const WEB_CONTEXT WebContext = .WINDOW
+
+if TARGET ==.JAVASCRIPT {
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    class Channel {
+      def sourceAsHTMLDocument HTMLDocument {
+        var result dynamic = (self as dynamic)["source"]
+        assert(result == null || HTML.instanceOf(result, "Document"))
+        return result
+      }
+      def sourceIsHTMLDocument bool {
+        return (self as dynamic)["source"] == null || HTML.instanceOf((self as dynamic)["source"], "Document")
+      }
+      def source=(value HTMLDocument) {
+        (self as dynamic)["source"] = value
+      }
+      def sourceAsPort Port {
+        var result dynamic = (self as dynamic)["source"]
+        assert(result == null || HTML.instanceOf(result, "Port"))
+        return result
+      }
+      def sourceIsPort bool {
+        return (self as dynamic)["source"] == null || HTML.instanceOf((self as dynamic)["source"], "Port")
+      }
+      def source=(value Port) {
+        (self as dynamic)["source"] = value
+      }
+      def open(options Options)
+      def ping
+      def show
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    @rename("Document")
+    class HTMLDocument {
+    }
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    class Options {
+      var document JSOptional<HTMLDocument>
+      def document=(value HTMLDocument) {
+        (self as dynamic)["document"] = value
+      }
+      var enabled JSOptional<bool>
+      def enabled=(value bool) {
+        (self as dynamic)["enabled"] = value
+      }
+    }
+    namespace Options {
+      def new Options {
+        var dictionary dynamic = dynamic.Object.create(null)
+        return dictionary
+      }
+    }
+  }
+
+  @import
+  class Port {
+  }
+
+  if WEB_CONTEXT ==.WINDOW {
+    @import
+    class Source {
+      def isHTMLDocument bool {
+        return (self as dynamic) == null || HTML.instanceOf((self as dynamic), "Document")
+      }
+      def asHTMLDocument HTMLDocument {
+        assert(isHTMLDocument)
+        return self as dynamic
+      }
+      def isPort bool {
+        return (self as dynamic) == null || HTML.instanceOf((self as dynamic), "Port")
+      }
+      def asPort Port {
+        assert(isPort)
+        return self as dynamic
+      }
+    }
+    namespace Source {
+      def new(value HTMLDocument) Source {
+        return value as dynamic
+      }
+      def new(value Port) Source {
+        return value as dynamic
+      }
+    }
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    class Channel {
+      var source Port
+      def open(options Options)
+      def ping
+    }
+  }
+
+  if WEB_CONTEXT ==.DEDICATED_WORKER || WEB_CONTEXT ==.SHARED_WORKER || WEB_CONTEXT ==.SERVICE_WORKER {
+    @import
+    class Options {
+      var enabled JSOptional<bool>
+      def enabled=(value bool) {
+        (self as dynamic)["enabled"] = value
+      }
+    }
+    namespace Options {
+      def new Options {
+        var dictionary dynamic = dynamic.Object.create(null)
+        return dictionary
+      }
+    }
+  }
+}

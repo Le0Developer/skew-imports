@@ -1,0 +1,18 @@
+{
+  "source": "https://tc39.es/ecma262/multipage/",
+  "reviewed": "2026-12-12",
+  "typedArrays": [
+    {"name": "Int8Array", "element": "int", "bytes": 1},
+    {"name": "Uint8Array", "element": "int", "bytes": 1},
+    {"name": "Uint8ClampedArray", "element": "int", "bytes": 1},
+    {"name": "Int16Array", "element": "int", "bytes": 2},
+    {"name": "Uint16Array", "element": "int", "bytes": 2},
+    {"name": "Int32Array", "element": "int", "bytes": 4},
+    {"name": "Uint32Array", "element": "int", "bytes": 4},
+    {"name": "Float16Array", "element": "double", "bytes": 2},
+    {"name": "Float32Array", "element": "double", "bytes": 4},
+    {"name": "Float64Array", "element": "double", "bytes": 8},
+    {"name": "BigInt64Array", "element": "JSBigInt", "bytes": 8},
+    {"name": "BigUint64Array", "element": "JSBigInt", "bytes": 8}
+  ]
+}

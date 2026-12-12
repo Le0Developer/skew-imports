@@ -1,0 +1,6 @@
+interface Node {};
+interface NodeOrString {};
+interface Widget {
+  undefined append(sequence<(Node or DOMString)> nodes);
+  undefined prepend(sequence<(DOMString or Node)> nodes);
+};

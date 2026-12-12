@@ -1,0 +1,7 @@
+[LegacyWindowAlias=OldRect]
+interface Rect {
+  attribute double x;
+};
+interface Widget {
+  readonly attribute OldRect bounds;
+};
